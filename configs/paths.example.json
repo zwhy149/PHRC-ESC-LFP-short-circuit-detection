@@ -1,0 +1,10 @@
+{
+  "data_5ah_root": "data/5Ah",
+  "data_100ah_root": "data/100Ah",
+  "notes": [
+    "Processed feature/result tables are already included under results/.",
+    "Raw Excel files are not included by default.",
+    "For raw-curve timing and representative-curve scripts, place raw records under data/100Ah or set PHRC_ESC_100AH_ROOT.",
+    "For full data regeneration, place 5Ah data under data/5Ah or set PHRC_ESC_5AH_ROOT."
+  ]
+}

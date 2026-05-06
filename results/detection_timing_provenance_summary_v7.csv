@@ -1,0 +1,10 @@
+﻿class,onset_kind_v7,evidence_status,detected,pre_onset_alarm,censored,n
+0.01ohm,raw_visible_onset_estimated,instant_raw_evidence,1,0,0,14
+0.1ohm,raw_visible_onset_estimated,instant_raw_evidence,1,0,0,20
+10ohm,explicit_label_onset,pre_onset_alarm_excluded,1,1,0,2
+10ohm,feature_event_fallback_estimated,unlocalized,0,0,1,10
+10ohm,raw_visible_onset_estimated,instant_raw_evidence,1,0,0,8
+1ohm,feature_event_fallback_estimated,cusum_confirmation,1,0,0,1
+1ohm,feature_event_fallback_estimated,unlocalized,0,0,1,8
+1ohm,raw_visible_onset_estimated,instant_raw_evidence,0,0,1,1
+1ohm,raw_visible_onset_estimated,instant_raw_evidence,1,0,0,9

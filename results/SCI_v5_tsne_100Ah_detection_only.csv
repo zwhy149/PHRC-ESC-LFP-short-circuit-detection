@@ -1,0 +1,90 @@
+file,name,class,class_id,truth,pred,correct,confidence,fold,source_type,tsne1,tsne2
+data/100Ah/0.01ohmcc1.xlsx,0.01ohmcc1.xlsx,0.01ohm,4,4,4,1,0.9897753239513898,1,User-confirmed real/raw 100Ah,9.466808,1.76871
+data/100Ah/0.01ohmcc10.xlsx,0.01ohmcc10.xlsx,0.01ohm,4,4,4,1,0.7212906827571103,2,User-confirmed real/raw 100Ah,6.7607303,4.369436
+data/100Ah/0.01ohmcc2.xlsx,0.01ohmcc2.xlsx,0.01ohm,4,4,4,1,0.9434854547639736,3,User-confirmed real/raw 100Ah,8.892441,1.9146286
+data/100Ah/0.01ohmcc3.xlsx,0.01ohmcc3.xlsx,0.01ohm,4,4,4,1,0.8908855032632388,4,User-confirmed real/raw 100Ah,7.6442003,1.0148852
+data/100Ah/0.01ohmcc4.xlsx,0.01ohmcc4.xlsx,0.01ohm,4,4,4,1,0.7846132218481411,5,User-confirmed real/raw 100Ah,7.6840186,1.1993471
+data/100Ah/0.01ohmcc5.xlsx,0.01ohmcc5.xlsx,0.01ohm,4,4,4,1,0.8122227328902998,1,User-confirmed real/raw 100Ah,7.4541235,3.2773688
+data/100Ah/0.01ohmcc6.xlsx,0.01ohmcc6.xlsx,0.01ohm,4,4,4,1,0.8063615710536999,2,User-confirmed real/raw 100Ah,9.189417,0.53962433
+data/100Ah/0.01ohmcc7.xlsx,0.01ohmcc7.xlsx,0.01ohm,4,4,4,1,0.7856903477304661,3,User-confirmed real/raw 100Ah,6.111879,3.016532
+data/100Ah/0.01ohmcc8.xlsx,0.01ohmcc8.xlsx,0.01ohm,4,4,4,1,0.8922967553132688,4,User-confirmed real/raw 100Ah,6.1151466,3.0986395
+data/100Ah/0.01ohmcc9.xlsx,0.01ohmcc9.xlsx,0.01ohm,4,4,4,1,0.7726580675208575,5,User-confirmed real/raw 100Ah,9.320114,1.5753957
+data/100Ah/0.01Ω 1.xlsx,0.01Ω 1.xlsx,0.01ohm,4,4,4,1,0.5209892158613901,1,User-confirmed real/raw 100Ah,-2.6471035,-2.1648154
+data/100Ah/0.01Ω 2.xlsx,0.01Ω 2.xlsx,0.01ohm,4,4,4,1,0.592777582185165,2,User-confirmed real/raw 100Ah,-1.5301573,-2.238809
+data/100Ah/0.01Ω 3.xlsx,0.01Ω 3.xlsx,0.01ohm,4,4,4,1,0.4532787530274451,3,User-confirmed real/raw 100Ah,-0.29833522,-4.3113074
+data/100Ah/0.01Ω 4.xlsx,0.01Ω 4.xlsx,0.01ohm,4,4,4,1,0.5888288717963035,4,User-confirmed real/raw 100Ah,-1.6540878,-1.9480956
+data/100Ah/0.1ohm cc 1.xlsx,0.1ohm cc 1.xlsx,0.1ohm,3,3,3,1,0.9286746938302498,1,User-confirmed real/raw 100Ah,9.473298,5.6119237
+data/100Ah/0.1ohm cc 10.xlsx,0.1ohm cc 10.xlsx,0.1ohm,3,3,2,0,0.3083773268526394,2,User-confirmed real/raw 100Ah,9.322293,8.839489
+data/100Ah/0.1ohm cc 2.xlsx,0.1ohm cc 2.xlsx,0.1ohm,3,3,3,1,0.9698811409613928,3,User-confirmed real/raw 100Ah,9.467503,6.60715
+data/100Ah/0.1ohm cc 3.xlsx,0.1ohm cc 3.xlsx,0.1ohm,3,3,3,1,0.8845596221472048,4,User-confirmed real/raw 100Ah,11.351671,4.885513
+data/100Ah/0.1ohm cc 4.xlsx,0.1ohm cc 4.xlsx,0.1ohm,3,3,3,1,0.9187297169964016,5,User-confirmed real/raw 100Ah,10.47798,5.3475137
+data/100Ah/0.1ohm cc 5.xlsx,0.1ohm cc 5.xlsx,0.1ohm,3,3,3,1,0.9803388163403132,1,User-confirmed real/raw 100Ah,10.517097,5.9191947
+data/100Ah/0.1ohm cc 6.xlsx,0.1ohm cc 6.xlsx,0.1ohm,3,3,3,1,0.9876827635305316,2,User-confirmed real/raw 100Ah,10.180621,6.9845896
+data/100Ah/0.1ohm cc 7.xlsx,0.1ohm cc 7.xlsx,0.1ohm,3,3,3,1,0.9603845825027616,3,User-confirmed real/raw 100Ah,10.659317,6.450333
+data/100Ah/0.1ohm cc 8.xlsx,0.1ohm cc 8.xlsx,0.1ohm,3,3,3,1,0.9574885244980827,4,User-confirmed real/raw 100Ah,11.091275,6.618922
+data/100Ah/0.1ohm cc 9.xlsx,0.1ohm cc 9.xlsx,0.1ohm,3,3,3,1,0.8530163438079919,5,User-confirmed real/raw 100Ah,10.57847,7.0089884
+data/100Ah/0.1Ω 1.xlsx,0.1Ω 1.xlsx,0.1ohm,3,3,3,1,0.7292890588853318,1,User-confirmed real/raw 100Ah,-4.063228,-3.248776
+data/100Ah/0.1Ω 2.xlsx,0.1Ω 2.xlsx,0.1ohm,3,3,3,1,0.9634762177742472,3,User-confirmed real/raw 100Ah,-1.1291683,-6.5367794
+data/100Ah/0.1Ω 3.xlsx,0.1Ω 3.xlsx,0.1ohm,3,3,3,1,0.6624634284789479,4,User-confirmed real/raw 100Ah,-1.7702821,-4.8616505
+data/100Ah/0.1Ω 4.xlsx,0.1Ω 4.xlsx,0.1ohm,3,3,3,1,0.961996284909126,5,User-confirmed real/raw 100Ah,-2.9405408,-4.690801
+data/100Ah/0.1Ω 5.xlsx,0.1Ω 5.xlsx,0.1ohm,3,3,3,1,0.9759598785992069,1,User-confirmed real/raw 100Ah,-2.7094214,-5.2429786
+data/100Ah/10ohm cc 1.xlsx,10ohm cc 1.xlsx,10ohm,1,1,1,1,0.999061622471802,1,User-confirmed real/raw 100Ah,13.730027,8.777511
+data/100Ah/10ohm cc 10.xlsx,10ohm cc 10.xlsx,10ohm,1,1,1,1,0.9890073677333068,2,User-confirmed real/raw 100Ah,16.413671,9.387892
+data/100Ah/10ohm cc 2.xlsx,10ohm cc 2.xlsx,10ohm,1,1,1,1,0.9931315878109775,3,User-confirmed real/raw 100Ah,15.953399,8.648978
+data/100Ah/10ohm cc 3.xlsx,10ohm cc 3.xlsx,10ohm,1,1,1,1,0.9935515530076946,4,User-confirmed real/raw 100Ah,15.117382,9.618018
+data/100Ah/10ohm cc 4.xlsx,10ohm cc 4.xlsx,10ohm,1,1,1,1,0.9828536320802908,5,User-confirmed real/raw 100Ah,15.883229,9.115895
+data/100Ah/10ohm cc 5.xlsx,10ohm cc 5.xlsx,10ohm,1,1,1,1,0.99638029640989,1,User-confirmed real/raw 100Ah,14.896571,8.862451
+data/100Ah/10ohm cc 6.xlsx,10ohm cc 6.xlsx,10ohm,1,1,1,1,0.9927401559699588,2,User-confirmed real/raw 100Ah,15.884304,9.824832
+data/100Ah/10ohm cc 7.xlsx,10ohm cc 7.xlsx,10ohm,1,1,1,1,0.9334114876937636,3,User-confirmed real/raw 100Ah,14.352831,8.295231
+data/100Ah/10ohm cc 8.xlsx,10ohm cc 8.xlsx,10ohm,1,1,1,1,0.9970537577527174,4,User-confirmed real/raw 100Ah,13.705764,8.954713
+data/100Ah/10ohm cc 9.xlsx,10ohm cc 9.xlsx,10ohm,1,1,1,1,0.9944925902666898,5,User-confirmed real/raw 100Ah,14.686609,9.377166
+data/100Ah/10om 10.csv,10om 10.csv,10ohm,1,1,1,1,0.9629962138062432,2,User-confirmed real/raw 100Ah,-5.3056455,-11.265859
+data/100Ah/10om 9.csv,10om 9.csv,10ohm,1,1,1,1,0.9537465719269824,5,User-confirmed real/raw 100Ah,-4.8247905,-9.357403
+data/100Ah/10Ω 1.xlsx,10Ω 1.xlsx,10ohm,1,1,1,1,0.7734737569729542,1,User-confirmed real/raw 100Ah,-7.0992126,-9.038298
+data/100Ah/10Ω 2.xlsx,10Ω 2.xlsx,10ohm,1,1,1,1,0.9191677179905864,3,User-confirmed real/raw 100Ah,-6.4325857,-8.432808
+data/100Ah/10Ω 3.xlsx,10Ω 3.xlsx,10ohm,1,1,1,1,0.5337262715125729,4,User-confirmed real/raw 100Ah,-6.787541,-9.214979
+data/100Ah/10Ω 4.xlsx,10Ω 4.xlsx,10ohm,1,1,1,1,0.7467634712950936,5,User-confirmed real/raw 100Ah,-7.9886327,-8.428862
+data/100Ah/10Ω 5.xlsx,10Ω 5.xlsx,10ohm,1,1,1,1,0.9250942399090132,1,User-confirmed real/raw 100Ah,-7.563791,-8.0202
+data/100Ah/1ohmcc1.xlsx,1ohmcc1.xlsx,1ohm,2,2,1,0,0.5069857997693955,1,User-confirmed real/raw 100Ah,11.0226345,9.712231
+data/100Ah/1ohmcc10.xlsx,1ohmcc10.xlsx,1ohm,2,2,2,1,0.9554017574689384,2,User-confirmed real/raw 100Ah,14.017605,10.165002
+data/100Ah/1ohmcc2.xlsx,1ohmcc2.xlsx,1ohm,2,2,2,1,0.9647650497623624,3,User-confirmed real/raw 100Ah,12.637522,12.044112
+data/100Ah/1ohmcc3.xlsx,1ohmcc3.xlsx,1ohm,2,2,2,1,0.5969474513686409,4,User-confirmed real/raw 100Ah,11.282651,10.128061
+data/100Ah/1ohmcc4.xlsx,1ohmcc4.xlsx,1ohm,2,2,2,1,0.4921338584229138,5,User-confirmed real/raw 100Ah,10.816876,9.123308
+data/100Ah/1ohmcc5.xlsx,1ohmcc5.xlsx,1ohm,2,2,2,1,0.5215783859234363,1,User-confirmed real/raw 100Ah,11.219018,8.818236
+data/100Ah/1ohmcc6.xlsx,1ohmcc6.xlsx,1ohm,2,2,2,1,0.947475072281659,2,User-confirmed real/raw 100Ah,13.142652,12.495469
+data/100Ah/1ohmcc7.xlsx,1ohmcc7.xlsx,1ohm,2,2,2,1,0.928228120243081,3,User-confirmed real/raw 100Ah,14.602191,10.854883
+data/100Ah/1ohmcc8.xlsx,1ohmcc8.xlsx,1ohm,2,2,2,1,0.96922081906405,4,User-confirmed real/raw 100Ah,14.369322,10.7139225
+data/100Ah/1ohmcc9.xlsx,1ohmcc9.xlsx,1ohm,2,2,2,1,0.8743613878204944,5,User-confirmed real/raw 100Ah,12.206068,12.161106
+data/100Ah/1Ω 1.xlsx,1Ω 1.xlsx,1ohm,2,2,2,1,0.925487151884255,1,User-confirmed real/raw 100Ah,-10.264407,-7.0127296
+data/100Ah/1Ω 2.xlsx,1Ω 2.xlsx,1ohm,2,2,2,1,0.9426237628548436,3,User-confirmed real/raw 100Ah,-9.785491,-6.3128448
+data/100Ah/1Ω 4.xlsx,1Ω 4.xlsx,1ohm,2,2,2,1,0.9445762154160444,4,User-confirmed real/raw 100Ah,-9.73092,-6.8990865
+data/100Ah/1Ω 5.xlsx,1Ω 5.xlsx,1ohm,2,2,2,1,0.8872777171522056,5,User-confirmed real/raw 100Ah,-9.2952795,-6.5079374
+data/100Ah/7 0.1Ω 10.xlsx,7 0.1Ω 10.xlsx,0.1ohm,3,3,3,1,0.8835868265310141,2,User-confirmed real/raw 100Ah,-1.1632247,-6.3067946
+data/100Ah/7 0.1Ω 6.xlsx,7 0.1Ω 6.xlsx,0.1ohm,3,3,3,1,0.9494782645249052,2,User-confirmed real/raw 100Ah,-3.3393779,-5.8020577
+data/100Ah/7 0.1Ω 7.xlsx,7 0.1Ω 7.xlsx,0.1ohm,3,3,3,1,0.9253156524734368,3,User-confirmed real/raw 100Ah,-3.3543937,-5.99508
+data/100Ah/7 0.1Ω 8.xlsx,7 0.1Ω 8.xlsx,0.1ohm,3,3,3,1,0.5681168879400652,4,User-confirmed real/raw 100Ah,-2.439591,-7.119868
+data/100Ah/7 0.1Ω 9.xlsx,7 0.1Ω 9.xlsx,0.1ohm,3,3,3,1,0.7418371575458731,5,User-confirmed real/raw 100Ah,-8.018579,-1.0049361
+data/100Ah/7 10om 6.xlsx,7 10om 6.xlsx,10ohm,1,1,1,1,0.8075547273157399,2,User-confirmed real/raw 100Ah,-7.993224,-11.369766
+data/100Ah/7 10om 7.xlsx,7 10om 7.xlsx,10ohm,1,1,1,1,0.5709574772313463,3,User-confirmed real/raw 100Ah,-6.327602,-7.3244095
+data/100Ah/7 10om 8.xlsx,7 10om 8.xlsx,10ohm,1,1,2,0,0.5844794893807718,4,User-confirmed real/raw 100Ah,-7.1342564,-9.822378
+data/100Ah/7 1om 6.xlsx,7 1om 6.xlsx,1ohm,2,2,2,1,0.6445297600177414,1,User-confirmed real/raw 100Ah,-6.3086796,-10.181158
+data/100Ah/7 1om 7.xlsx,7 1om 7.xlsx,1ohm,2,2,2,1,0.8684108488388302,2,User-confirmed real/raw 100Ah,-5.923656,-9.803742
+data/100Ah/7 1om10.xlsx,7 1om10.xlsx,1ohm,2,2,1,0,0.5607121964336254,2,User-confirmed real/raw 100Ah,-5.762311,-7.981131
+data/100Ah/7 1om8.xlsx,7 1om8.xlsx,1ohm,2,2,2,1,0.6660473247801204,3,User-confirmed real/raw 100Ah,-5.321297,-8.248096
+data/100Ah/7 1om9.xlsx,7 1om9.xlsx,1ohm,2,2,2,1,0.9068019596212842,4,User-confirmed real/raw 100Ah,-5.7019825,-9.121791
+data/100Ah/Normal 3.xlsx,Normal 3.xlsx,Normal,0,0,0,1,0.9090556827234352,5,User-confirmed real/raw 100Ah,-3.6702096,-3.331719
+data/100Ah/Normal1.xlsx,Normal1.xlsx,Normal,0,0,0,1,0.660041400390619,1,User-confirmed real/raw 100Ah,-9.15783,-7.82349
+data/100Ah/Normal10.xlsx,Normal10.xlsx,Normal,0,0,0,1,0.508376101694649,2,User-confirmed real/raw 100Ah,-4.836193,-6.471036
+data/100Ah/Normal11.xlsx,Normal11.xlsx,Normal,0,0,0,1,0.8825685100807531,3,User-confirmed real/raw 100Ah,-5.2808714,-2.140074
+data/100Ah/Normal12.xlsx,Normal12.xlsx,Normal,0,0,0,1,0.9172951027576168,4,User-confirmed real/raw 100Ah,-0.0061632697,-8.111358
+data/100Ah/Normal13.xlsx,Normal13.xlsx,Normal,0,0,0,1,0.9864145345848888,5,User-confirmed real/raw 100Ah,-0.45005378,-8.342558
+data/100Ah/Normal14.xlsx,Normal14.xlsx,Normal,0,0,0,1,0.9699646123152526,1,User-confirmed real/raw 100Ah,-1.9096547,-8.714084
+data/100Ah/Normal15.xlsx,Normal15.xlsx,Normal,0,0,0,1,0.9491185302952488,2,User-confirmed real/raw 100Ah,-2.8671145,-8.247385
+data/100Ah/Normal16.xlsx,Normal16.xlsx,Normal,0,0,0,1,0.678345740850326,3,User-confirmed real/raw 100Ah,-8.707023,-7.2484922
+data/100Ah/Normal2.xlsx,Normal2.xlsx,Normal,0,0,0,1,0.6280649146154669,4,User-confirmed real/raw 100Ah,-3.1195111,-3.8678606
+data/100Ah/Normal4.xlsx,Normal4.xlsx,Normal,0,0,0,1,0.9123311404308636,1,User-confirmed real/raw 100Ah,-1.6464766,-4.362933
+data/100Ah/Normal5.xlsx,Normal5.xlsx,Normal,0,0,0,1,0.981384896306284,2,User-confirmed real/raw 100Ah,-5.895623,-2.9906526
+data/100Ah/Normal6.xlsx,Normal6.xlsx,Normal,0,0,0,1,0.9825758037817311,3,User-confirmed real/raw 100Ah,-6.255884,-2.9321911
+data/100Ah/Normal7.xlsx,Normal7.xlsx,Normal,0,0,0,1,0.913570621568167,4,User-confirmed real/raw 100Ah,-7.023396,-2.901231
+data/100Ah/Normal8.xlsx,Normal8.xlsx,Normal,0,0,0,1,0.6853168309476748,5,User-confirmed real/raw 100Ah,-7.6295133,-3.9616997
+data/100Ah/Normal9.xlsx,Normal9.xlsx,Normal,0,0,3,0,0.7587503942146512,1,User-confirmed real/raw 100Ah,-7.8660493,-1.2144384

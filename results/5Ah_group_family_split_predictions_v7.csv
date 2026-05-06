@@ -1,0 +1,573 @@
+﻿split_type,task,fold,file,name,family,group,truth,pred,correct
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm1_charge.xlsx,0.01ohm1_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|1,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm10_charge.xlsx,0.01ohm10_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|10,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm2_charge.xlsx,0.01ohm2_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|2,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm3_charge.xlsx,0.01ohm3_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|3,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm4_charge.xlsx,0.01ohm4_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|4,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm5_charge.xlsx,0.01ohm5_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|5,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm6_charge.xlsx,0.01ohm6_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|6,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm7_charge.xlsx,0.01ohm7_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|7,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm8_charge.xlsx,0.01ohm8_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|8,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.01ohm9_charge.xlsx,0.01ohm9_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|9,5Ah|DT-charge|0.01ohm|aug,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/0.1Ω_70SOC - 1.xlsx,0.1Ω_70SOC - 1.xlsx,5Ah|DT|0.1ohm|raw|1,raw_file|0.1Ω_70SOC - 1.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/10Ω_30SOC -4.xlsx,10Ω_30SOC -4.xlsx,5Ah|DT|10ohm|raw|4,raw_file|10Ω_30SOC -4.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/1Ω_70SOC - 2.xlsx,1Ω_70SOC - 2.xlsx,5Ah|DT|1ohm|raw|2,raw_file|1Ω_70SOC - 2.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/1Ω13.xlsx,1Ω13.xlsx,5Ah|DT|1ohm|raw|13,raw_file|1Ω13.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/DT/1Ω17.xlsx,1Ω17.xlsx,5Ah|DT|1ohm|raw|17,raw_file|1Ω17.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/GZ/0.01Ω_3.xlsx,0.01Ω_3.xlsx,5Ah|GZ|0.01ohm|raw|3,raw_file|0.01Ω_3.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/GZ/0.1Ω_8.xlsx,0.1Ω_8.xlsx,5Ah|GZ|0.1ohm|raw|8,raw_file|0.1Ω_8.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/GZ/0.1Ω_99.xlsx,0.1Ω_99.xlsx,5Ah|GZ|0.1ohm|raw|99,raw_file|0.1Ω_99.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/GZ/10Ω_4.xlsx,10Ω_4.xlsx,5Ah|GZ|10ohm|raw|4,raw_file|10Ω_4.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/GZ/10Ω_7.xlsx,10Ω_7.xlsx,5Ah|GZ|10ohm|raw|7,raw_file|10Ω_7.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/GZ/1Ω_5.xlsx,1Ω_5.xlsx,5Ah|GZ|1ohm|raw|5,raw_file|1Ω_5.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/GZ/1Ω_7.xlsx,1Ω_7.xlsx,5Ah|GZ|1ohm|raw|7,raw_file|1Ω_7.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/GZ/1Ω_99.xlsx,1Ω_99.xlsx,5Ah|GZ|1ohm|raw|99,raw_file|1Ω_99.xlsx,1,1,1
+augmentation-family-safe,binary,1,data/5Ah/Normal/Normal_2.xlsx,Normal_2.xlsx,5Ah|unknown|Normal|raw|2,raw_file|Normal_2.xlsx,0,0,1
+augmentation-family-safe,binary,1,data/5Ah/Normal/Normal_d15.xlsx,Normal_d15.xlsx,5Ah|unknown|Normal|raw|15,raw_file|Normal_d15.xlsx,0,1,0
+augmentation-family-safe,binary,1,data/5Ah/Normal/Normal_d2.xlsx,Normal_d2.xlsx,5Ah|unknown|Normal|raw|2,raw_file|Normal_d2.xlsx,0,0,1
+augmentation-family-safe,binary,1,data/5Ah/Normal/Normal_d3.xlsx,Normal_d3.xlsx,5Ah|unknown|Normal|raw|3,raw_file|Normal_d3.xlsx,0,0,1
+augmentation-family-safe,binary,1,data/5Ah/Normal/Normal_d4.xlsx,Normal_d4.xlsx,5Ah|unknown|Normal|raw|4,raw_file|Normal_d4.xlsx,0,0,1
+augmentation-family-safe,binary,1,data/5Ah/Normal/Normal_dY.xlsx,Normal_dY.xlsx,5Ah|unknown|Normal|raw|Normal_dY,raw_file|Normal_dY.xlsx,0,0,1
+augmentation-family-safe,binary,2,data/5Ah/DT/0.1Ω_70SOC - 2.xlsx,0.1Ω_70SOC - 2.xlsx,5Ah|DT|0.1ohm|raw|2,raw_file|0.1Ω_70SOC - 2.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/0soc 1ohm1_charge.xlsx,0soc 1ohm1_charge.xlsx,5Ah|DT-charge|1ohm|aug|1,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/10Ω_30SOC -5.xlsx,10Ω_30SOC -5.xlsx,5Ah|DT|10ohm|raw|5,raw_file|10Ω_30SOC -5.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/10Ω_70SOC -4.xlsx,10Ω_70SOC -4.xlsx,5Ah|DT|10ohm|raw|4,raw_file|10Ω_70SOC -4.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/10Ω_70SOC -5.xlsx,10Ω_70SOC -5.xlsx,5Ah|DT|10ohm|raw|5,raw_file|10Ω_70SOC -5.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/10Ω_90SOC -2.xlsx,10Ω_90SOC -2.xlsx,5Ah|DT|10ohm|raw|2,raw_file|10Ω_90SOC -2.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm10_charge.xlsx,1ohm10_charge.xlsx,5Ah|DT-charge|1ohm|aug|10,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm2_charge.xlsx,1ohm2_charge.xlsx,5Ah|DT-charge|1ohm|aug|2,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm3_charge.xlsx,1ohm3_charge.xlsx,5Ah|DT-charge|1ohm|aug|3,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm4_charge.xlsx,1ohm4_charge.xlsx,5Ah|DT-charge|1ohm|aug|4,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm5_charge.xlsx,1ohm5_charge.xlsx,5Ah|DT-charge|1ohm|aug|5,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm6_charge.xlsx,1ohm6_charge.xlsx,5Ah|DT-charge|1ohm|aug|6,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm7_charge.xlsx,1ohm7_charge.xlsx,5Ah|DT-charge|1ohm|aug|7,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm8_charge.xlsx,1ohm8_charge.xlsx,5Ah|DT-charge|1ohm|aug|8,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1ohm9_charge.xlsx,1ohm9_charge.xlsx,5Ah|DT-charge|1ohm|aug|9,5Ah|DT-charge|1ohm|aug,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1Ω_70SOC - 3.xlsx,1Ω_70SOC - 3.xlsx,5Ah|DT|1ohm|raw|3,raw_file|1Ω_70SOC - 3.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/DT/1Ω21.xlsx,1Ω21.xlsx,5Ah|DT|1ohm|raw|21,raw_file|1Ω21.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/GZ/0.01Ω_2.xlsx,0.01Ω_2.xlsx,5Ah|GZ|0.01ohm|raw|2,raw_file|0.01Ω_2.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/GZ/0.01Ω_Y.xlsx,0.01Ω_Y.xlsx,5Ah|GZ|0.01ohm|raw|01,raw_file|0.01Ω_Y.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/GZ/0.1Ω_5.xlsx,0.1Ω_5.xlsx,5Ah|GZ|0.1ohm|raw|5,raw_file|0.1Ω_5.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/GZ/10Ω_5.xlsx,10Ω_5.xlsx,5Ah|GZ|10ohm|raw|5,raw_file|10Ω_5.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/GZ/10Ω_9.xlsx,10Ω_9.xlsx,5Ah|GZ|10ohm|raw|9,raw_file|10Ω_9.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/GZ/1Ω_1.xlsx,1Ω_1.xlsx,5Ah|GZ|1ohm|raw|1,raw_file|1Ω_1.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/GZ/1Ω_9.xlsx,1Ω_9.xlsx,5Ah|GZ|1ohm|raw|9,raw_file|1Ω_9.xlsx,1,1,1
+augmentation-family-safe,binary,2,data/5Ah/Normal/Normal_7.xlsx,Normal_7.xlsx,5Ah|unknown|Normal|raw|7,raw_file|Normal_7.xlsx,0,0,1
+augmentation-family-safe,binary,2,data/5Ah/Normal/Normal_d13.xlsx,Normal_d13.xlsx,5Ah|unknown|Normal|raw|13,raw_file|Normal_d13.xlsx,0,1,0
+augmentation-family-safe,binary,2,data/5Ah/Normal/Normal_d14.xlsx,Normal_d14.xlsx,5Ah|unknown|Normal|raw|14,raw_file|Normal_d14.xlsx,0,0,1
+augmentation-family-safe,binary,2,data/5Ah/Normal/Normal_d7.xlsx,Normal_d7.xlsx,5Ah|unknown|Normal|raw|7,raw_file|Normal_d7.xlsx,0,0,1
+augmentation-family-safe,binary,2,data/5Ah/Normal/Normal4.xlsx,Normal4.xlsx,5Ah|unknown|Normal|raw|4,raw_file|Normal4.xlsx,0,0,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.01Ω_70SOC - Y.xlsx,0.01Ω_70SOC - Y.xlsx,5Ah|DT|0.01ohm|raw|70,raw_file|0.01Ω_70SOC - Y.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm1_charge.xlsx,0.1ohm1_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|1,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm10_charge.xlsx,0.1ohm10_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|10,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm2_charge.xlsx,0.1ohm2_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|2,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm3_charge.xlsx,0.1ohm3_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|3,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm4_charge.xlsx,0.1ohm4_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|4,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm5_charge.xlsx,0.1ohm5_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|5,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm6_charge.xlsx,0.1ohm6_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|6,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm7_charge.xlsx,0.1ohm7_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|7,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm8_charge.xlsx,0.1ohm8_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|8,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/0.1ohm9_charge.xlsx,0.1ohm9_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|9,5Ah|DT-charge|0.1ohm|aug,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/10Ω_30SOC -2.xlsx,10Ω_30SOC -2.xlsx,5Ah|DT|10ohm|raw|2,raw_file|10Ω_30SOC -2.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/10Ω_30SOC -Y.xlsx,10Ω_30SOC -Y.xlsx,5Ah|DT|10ohm|raw|30,raw_file|10Ω_30SOC -Y.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/10Ω_50SOC -3.xlsx,10Ω_50SOC -3.xlsx,5Ah|DT|10ohm|raw|3,raw_file|10Ω_50SOC -3.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/10Ω_50SOC -4.xlsx,10Ω_50SOC -4.xlsx,5Ah|DT|10ohm|raw|4,raw_file|10Ω_50SOC -4.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/10Ω_50SOC -5.xlsx,10Ω_50SOC -5.xlsx,5Ah|DT|10ohm|raw|5,raw_file|10Ω_50SOC -5.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/10Ω_70SOC -2.xlsx,10Ω_70SOC -2.xlsx,5Ah|DT|10ohm|raw|2,raw_file|10Ω_70SOC -2.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/1Ω18.xlsx,1Ω18.xlsx,5Ah|DT|1ohm|raw|18,raw_file|1Ω18.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/DT/1Ω19.xlsx,1Ω19.xlsx,5Ah|DT|1ohm|raw|19,raw_file|1Ω19.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/GZ/0.01Ω_8.xlsx,0.01Ω_8.xlsx,5Ah|GZ|0.01ohm|raw|8,raw_file|0.01Ω_8.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/GZ/0.01Ω_9.xlsx,0.01Ω_9.xlsx,5Ah|GZ|0.01ohm|raw|9,raw_file|0.01Ω_9.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/GZ/10Ω_8.xlsx,10Ω_8.xlsx,5Ah|GZ|10ohm|raw|8,raw_file|10Ω_8.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/GZ/1Ω_6.xlsx,1Ω_6.xlsx,5Ah|GZ|1ohm|raw|6,raw_file|1Ω_6.xlsx,1,1,1
+augmentation-family-safe,binary,3,data/5Ah/Normal/Normal_3.xlsx,Normal_3.xlsx,5Ah|unknown|Normal|raw|3,raw_file|Normal_3.xlsx,0,0,1
+augmentation-family-safe,binary,3,data/5Ah/Normal/Normal_d10.xlsx,Normal_d10.xlsx,5Ah|unknown|Normal|raw|10,raw_file|Normal_d10.xlsx,0,0,1
+augmentation-family-safe,binary,3,data/5Ah/Normal/Normal_d5.xlsx,Normal_d5.xlsx,5Ah|unknown|Normal|raw|5,raw_file|Normal_d5.xlsx,0,0,1
+augmentation-family-safe,binary,3,data/5Ah/Normal/Normal_d8.xlsx,Normal_d8.xlsx,5Ah|unknown|Normal|raw|8,raw_file|Normal_d8.xlsx,0,0,1
+augmentation-family-safe,binary,3,data/5Ah/Normal/Normal_d9.xlsx,Normal_d9.xlsx,5Ah|unknown|Normal|raw|9,raw_file|Normal_d9.xlsx,0,0,1
+augmentation-family-safe,binary,3,data/5Ah/Normal/Normal3.xlsx,Normal3.xlsx,5Ah|unknown|Normal|raw|3,raw_file|Normal3.xlsx,0,0,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm1_charge.xlsx,10ohm1_charge.xlsx,5Ah|DT-charge|10ohm|aug|1,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm10_charge.xlsx,10ohm10_charge.xlsx,5Ah|DT-charge|10ohm|aug|10,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm2_charge.xlsx,10ohm2_charge.xlsx,5Ah|DT-charge|10ohm|aug|2,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm3_charge.xlsx,10ohm3_charge.xlsx,5Ah|DT-charge|10ohm|aug|3,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm4_charge.xlsx,10ohm4_charge.xlsx,5Ah|DT-charge|10ohm|aug|4,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm5_charge.xlsx,10ohm5_charge.xlsx,5Ah|DT-charge|10ohm|aug|5,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm6_charge.xlsx,10ohm6_charge.xlsx,5Ah|DT-charge|10ohm|aug|6,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm7_charge.xlsx,10ohm7_charge.xlsx,5Ah|DT-charge|10ohm|aug|7,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm8_charge.xlsx,10ohm8_charge.xlsx,5Ah|DT-charge|10ohm|aug|8,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10ohm9_charge.xlsx,10ohm9_charge.xlsx,5Ah|DT-charge|10ohm|aug|9,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10Ω_50SOC -6.xlsx,10Ω_50SOC -6.xlsx,5Ah|DT|10ohm|raw|6,raw_file|10Ω_50SOC -6.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10Ω_70SOC -3.xlsx,10Ω_70SOC -3.xlsx,5Ah|DT|10ohm|raw|3,raw_file|10Ω_70SOC -3.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10Ω_70SOC -Y.xlsx,10Ω_70SOC -Y.xlsx,5Ah|DT|10ohm|raw|70,raw_file|10Ω_70SOC -Y.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/10Ω_90SOC -5.xlsx,10Ω_90SOC -5.xlsx,5Ah|DT|10ohm|raw|5,raw_file|10Ω_90SOC -5.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/1Ω_70SOC - 1.xlsx,1Ω_70SOC - 1.xlsx,5Ah|DT|1ohm|raw|1,raw_file|1Ω_70SOC - 1.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/1Ω16.xlsx,1Ω16.xlsx,5Ah|DT|1ohm|raw|16,raw_file|1Ω16.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/DT/1Ω20.xlsx,1Ω20.xlsx,5Ah|DT|1ohm|raw|20,raw_file|1Ω20.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/GZ/0.01Ω_4.xlsx,0.01Ω_4.xlsx,5Ah|GZ|0.01ohm|raw|4,raw_file|0.01Ω_4.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/GZ/0.01Ω_6.xlsx,0.01Ω_6.xlsx,5Ah|GZ|0.01ohm|raw|6,raw_file|0.01Ω_6.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/GZ/0.1Ω_6.xlsx,0.1Ω_6.xlsx,5Ah|GZ|0.1ohm|raw|6,raw_file|0.1Ω_6.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/GZ/10Ω_10.xlsx,10Ω_10.xlsx,5Ah|GZ|10ohm|raw|10,raw_file|10Ω_10.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/GZ/10Ω_2.xlsx,10Ω_2.xlsx,5Ah|GZ|10ohm|raw|2,raw_file|10Ω_2.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/GZ/10Ω_Y.xlsx,10Ω_Y.xlsx,5Ah|GZ|10ohm|raw|10,raw_file|10Ω_Y.xlsx,1,1,1
+augmentation-family-safe,binary,4,data/5Ah/Normal/Normal_6.xlsx,Normal_6.xlsx,5Ah|unknown|Normal|raw|6,raw_file|Normal_6.xlsx,0,0,1
+augmentation-family-safe,binary,4,data/5Ah/Normal/Normal_8.xlsx,Normal_8.xlsx,5Ah|unknown|Normal|raw|8,raw_file|Normal_8.xlsx,0,0,1
+augmentation-family-safe,binary,4,data/5Ah/Normal/Normal_9.xlsx,Normal_9.xlsx,5Ah|unknown|Normal|raw|9,raw_file|Normal_9.xlsx,0,0,1
+augmentation-family-safe,binary,4,data/5Ah/Normal/Normal_d12.xlsx,Normal_d12.xlsx,5Ah|unknown|Normal|raw|12,raw_file|Normal_d12.xlsx,0,1,0
+augmentation-family-safe,binary,4,data/5Ah/Normal/Normal_d6.xlsx,Normal_d6.xlsx,5Ah|unknown|Normal|raw|6,raw_file|Normal_d6.xlsx,0,0,1
+augmentation-family-safe,binary,5,data/5Ah/DT/10Ω_30SOC -3.xlsx,10Ω_30SOC -3.xlsx,5Ah|DT|10ohm|raw|3,raw_file|10Ω_30SOC -3.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/DT/10Ω_50SOC -2.xlsx,10Ω_50SOC -2.xlsx,5Ah|DT|10ohm|raw|2,raw_file|10Ω_50SOC -2.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/DT/10Ω_50SOC -Y.xlsx,10Ω_50SOC -Y.xlsx,5Ah|DT|10ohm|raw|50,raw_file|10Ω_50SOC -Y.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/DT/10Ω_90SOC -3.xlsx,10Ω_90SOC -3.xlsx,5Ah|DT|10ohm|raw|3,raw_file|10Ω_90SOC -3.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/DT/10Ω_90SOC -4.xlsx,10Ω_90SOC -4.xlsx,5Ah|DT|10ohm|raw|4,raw_file|10Ω_90SOC -4.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/DT/1Ω12.xlsx,1Ω12.xlsx,5Ah|DT|1ohm|raw|12,raw_file|1Ω12.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/DT/1Ω14.xlsx,1Ω14.xlsx,5Ah|DT|1ohm|raw|14,raw_file|1Ω14.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/DT/1Ω15.xlsx,1Ω15.xlsx,5Ah|DT|1ohm|raw|15,raw_file|1Ω15.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.01Ω_5.xlsx,0.01Ω_5.xlsx,5Ah|GZ|0.01ohm|raw|5,raw_file|0.01Ω_5.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.01Ω_7.xlsx,0.01Ω_7.xlsx,5Ah|GZ|0.01ohm|raw|7,raw_file|0.01Ω_7.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.01Ω_99.xlsx,0.01Ω_99.xlsx,5Ah|GZ|0.01ohm|raw|99,raw_file|0.01Ω_99.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.1Ω_2.xlsx,0.1Ω_2.xlsx,5Ah|GZ|0.1ohm|raw|2,raw_file|0.1Ω_2.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.1Ω_3.xlsx,0.1Ω_3.xlsx,5Ah|GZ|0.1ohm|raw|3,raw_file|0.1Ω_3.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.1Ω_4.xlsx,0.1Ω_4.xlsx,5Ah|GZ|0.1ohm|raw|4,raw_file|0.1Ω_4.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.1Ω_7.xlsx,0.1Ω_7.xlsx,5Ah|GZ|0.1ohm|raw|7,raw_file|0.1Ω_7.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.1Ω_9.xlsx,0.1Ω_9.xlsx,5Ah|GZ|0.1ohm|raw|9,raw_file|0.1Ω_9.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/0.1Ω_Y.xlsx,0.1Ω_Y.xlsx,5Ah|GZ|0.1ohm|raw|1,raw_file|0.1Ω_Y.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/10Ω_3.xlsx,10Ω_3.xlsx,5Ah|GZ|10ohm|raw|3,raw_file|10Ω_3.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/10Ω_6.xlsx,10Ω_6.xlsx,5Ah|GZ|10ohm|raw|6,raw_file|10Ω_6.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/1Ω_2.xlsx,1Ω_2.xlsx,5Ah|GZ|1ohm|raw|2,raw_file|1Ω_2.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/1Ω_3.xlsx,1Ω_3.xlsx,5Ah|GZ|1ohm|raw|3,raw_file|1Ω_3.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/1Ω_4.xlsx,1Ω_4.xlsx,5Ah|GZ|1ohm|raw|4,raw_file|1Ω_4.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/GZ/1Ω_8.xlsx,1Ω_8.xlsx,5Ah|GZ|1ohm|raw|8,raw_file|1Ω_8.xlsx,1,1,1
+augmentation-family-safe,binary,5,data/5Ah/Normal/Normal_4.xlsx,Normal_4.xlsx,5Ah|unknown|Normal|raw|4,raw_file|Normal_4.xlsx,0,0,1
+augmentation-family-safe,binary,5,data/5Ah/Normal/Normal_5.xlsx,Normal_5.xlsx,5Ah|unknown|Normal|raw|5,raw_file|Normal_5.xlsx,0,0,1
+augmentation-family-safe,binary,5,data/5Ah/Normal/Normal_99.xlsx,Normal_99.xlsx,5Ah|unknown|Normal|raw|99,raw_file|Normal_99.xlsx,0,0,1
+augmentation-family-safe,binary,5,data/5Ah/Normal/Normal.xlsx,Normal.xlsx,5Ah|unknown|Normal|raw|Normal,raw_file|Normal.xlsx,0,1,0
+augmentation-family-safe,binary,5,data/5Ah/Normal/Normal2.xlsx,Normal2.xlsx,5Ah|unknown|Normal|raw|2,raw_file|Normal2.xlsx,0,0,1
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm1_charge.xlsx,0.01ohm1_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|1,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm10_charge.xlsx,0.01ohm10_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|10,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm2_charge.xlsx,0.01ohm2_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|2,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm3_charge.xlsx,0.01ohm3_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|3,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm4_charge.xlsx,0.01ohm4_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|4,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm5_charge.xlsx,0.01ohm5_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|5,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm6_charge.xlsx,0.01ohm6_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|6,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm7_charge.xlsx,0.01ohm7_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|7,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm8_charge.xlsx,0.01ohm8_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|8,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/0.01ohm9_charge.xlsx,0.01ohm9_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|9,5Ah|DT-charge|0.01ohm|aug,4,3,0
+augmentation-family-safe,severity,1,data/5Ah/DT/10Ω_30SOC -2.xlsx,10Ω_30SOC -2.xlsx,5Ah|DT|10ohm|raw|2,raw_file|10Ω_30SOC -2.xlsx,1,1,1
+augmentation-family-safe,severity,1,data/5Ah/DT/10Ω_30SOC -3.xlsx,10Ω_30SOC -3.xlsx,5Ah|DT|10ohm|raw|3,raw_file|10Ω_30SOC -3.xlsx,1,1,1
+augmentation-family-safe,severity,1,data/5Ah/DT/10Ω_30SOC -4.xlsx,10Ω_30SOC -4.xlsx,5Ah|DT|10ohm|raw|4,raw_file|10Ω_30SOC -4.xlsx,1,1,1
+augmentation-family-safe,severity,1,data/5Ah/DT/10Ω_50SOC -5.xlsx,10Ω_50SOC -5.xlsx,5Ah|DT|10ohm|raw|5,raw_file|10Ω_50SOC -5.xlsx,1,1,1
+augmentation-family-safe,severity,1,data/5Ah/DT/10Ω_70SOC -2.xlsx,10Ω_70SOC -2.xlsx,5Ah|DT|10ohm|raw|2,raw_file|10Ω_70SOC -2.xlsx,1,1,1
+augmentation-family-safe,severity,1,data/5Ah/DT/10Ω_70SOC -Y.xlsx,10Ω_70SOC -Y.xlsx,5Ah|DT|10ohm|raw|70,raw_file|10Ω_70SOC -Y.xlsx,1,1,1
+augmentation-family-safe,severity,1,data/5Ah/DT/1Ω19.xlsx,1Ω19.xlsx,5Ah|DT|1ohm|raw|19,raw_file|1Ω19.xlsx,2,2,1
+augmentation-family-safe,severity,1,data/5Ah/DT/1Ω20.xlsx,1Ω20.xlsx,5Ah|DT|1ohm|raw|20,raw_file|1Ω20.xlsx,2,2,1
+augmentation-family-safe,severity,1,data/5Ah/DT/1Ω21.xlsx,1Ω21.xlsx,5Ah|DT|1ohm|raw|21,raw_file|1Ω21.xlsx,2,2,1
+augmentation-family-safe,severity,1,data/5Ah/GZ/0.1Ω_5.xlsx,0.1Ω_5.xlsx,5Ah|GZ|0.1ohm|raw|5,raw_file|0.1Ω_5.xlsx,3,3,1
+augmentation-family-safe,severity,1,data/5Ah/GZ/0.1Ω_6.xlsx,0.1Ω_6.xlsx,5Ah|GZ|0.1ohm|raw|6,raw_file|0.1Ω_6.xlsx,3,3,1
+augmentation-family-safe,severity,1,data/5Ah/GZ/0.1Ω_7.xlsx,0.1Ω_7.xlsx,5Ah|GZ|0.1ohm|raw|7,raw_file|0.1Ω_7.xlsx,3,3,1
+augmentation-family-safe,severity,1,data/5Ah/GZ/10Ω_6.xlsx,10Ω_6.xlsx,5Ah|GZ|10ohm|raw|6,raw_file|10Ω_6.xlsx,1,1,1
+augmentation-family-safe,severity,1,data/5Ah/GZ/1Ω_2.xlsx,1Ω_2.xlsx,5Ah|GZ|1ohm|raw|2,raw_file|1Ω_2.xlsx,2,2,1
+augmentation-family-safe,severity,1,data/5Ah/GZ/1Ω_6.xlsx,1Ω_6.xlsx,5Ah|GZ|1ohm|raw|6,raw_file|1Ω_6.xlsx,2,2,1
+augmentation-family-safe,severity,1,data/5Ah/GZ/1Ω_9.xlsx,1Ω_9.xlsx,5Ah|GZ|1ohm|raw|9,raw_file|1Ω_9.xlsx,2,2,1
+augmentation-family-safe,severity,1,data/5Ah/Normal/Normal_d10.xlsx,Normal_d10.xlsx,5Ah|unknown|Normal|raw|10,raw_file|Normal_d10.xlsx,0,0,1
+augmentation-family-safe,severity,1,data/5Ah/Normal/Normal_d13.xlsx,Normal_d13.xlsx,5Ah|unknown|Normal|raw|13,raw_file|Normal_d13.xlsx,0,2,0
+augmentation-family-safe,severity,1,data/5Ah/Normal/Normal_d14.xlsx,Normal_d14.xlsx,5Ah|unknown|Normal|raw|14,raw_file|Normal_d14.xlsx,0,2,0
+augmentation-family-safe,severity,1,data/5Ah/Normal/Normal_d2.xlsx,Normal_d2.xlsx,5Ah|unknown|Normal|raw|2,raw_file|Normal_d2.xlsx,0,0,1
+augmentation-family-safe,severity,1,data/5Ah/Normal/Normal_d7.xlsx,Normal_d7.xlsx,5Ah|unknown|Normal|raw|7,raw_file|Normal_d7.xlsx,0,0,1
+augmentation-family-safe,severity,2,data/5Ah/DT/0.1Ω_70SOC - 1.xlsx,0.1Ω_70SOC - 1.xlsx,5Ah|DT|0.1ohm|raw|1,raw_file|0.1Ω_70SOC - 1.xlsx,3,3,1
+augmentation-family-safe,severity,2,data/5Ah/DT/0soc 1ohm1_charge.xlsx,0soc 1ohm1_charge.xlsx,5Ah|DT-charge|1ohm|aug|1,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/10Ω_30SOC -5.xlsx,10Ω_30SOC -5.xlsx,5Ah|DT|10ohm|raw|5,raw_file|10Ω_30SOC -5.xlsx,1,1,1
+augmentation-family-safe,severity,2,data/5Ah/DT/10Ω_30SOC -Y.xlsx,10Ω_30SOC -Y.xlsx,5Ah|DT|10ohm|raw|30,raw_file|10Ω_30SOC -Y.xlsx,1,1,1
+augmentation-family-safe,severity,2,data/5Ah/DT/10Ω_50SOC -3.xlsx,10Ω_50SOC -3.xlsx,5Ah|DT|10ohm|raw|3,raw_file|10Ω_50SOC -3.xlsx,1,1,1
+augmentation-family-safe,severity,2,data/5Ah/DT/10Ω_50SOC -6.xlsx,10Ω_50SOC -6.xlsx,5Ah|DT|10ohm|raw|6,raw_file|10Ω_50SOC -6.xlsx,1,1,1
+augmentation-family-safe,severity,2,data/5Ah/DT/10Ω_70SOC -4.xlsx,10Ω_70SOC -4.xlsx,5Ah|DT|10ohm|raw|4,raw_file|10Ω_70SOC -4.xlsx,1,1,1
+augmentation-family-safe,severity,2,data/5Ah/DT/10Ω_90SOC -2.xlsx,10Ω_90SOC -2.xlsx,5Ah|DT|10ohm|raw|2,raw_file|10Ω_90SOC -2.xlsx,1,1,1
+augmentation-family-safe,severity,2,data/5Ah/DT/10Ω_90SOC -4.xlsx,10Ω_90SOC -4.xlsx,5Ah|DT|10ohm|raw|4,raw_file|10Ω_90SOC -4.xlsx,1,1,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm10_charge.xlsx,1ohm10_charge.xlsx,5Ah|DT-charge|1ohm|aug|10,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm2_charge.xlsx,1ohm2_charge.xlsx,5Ah|DT-charge|1ohm|aug|2,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm3_charge.xlsx,1ohm3_charge.xlsx,5Ah|DT-charge|1ohm|aug|3,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm4_charge.xlsx,1ohm4_charge.xlsx,5Ah|DT-charge|1ohm|aug|4,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm5_charge.xlsx,1ohm5_charge.xlsx,5Ah|DT-charge|1ohm|aug|5,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm6_charge.xlsx,1ohm6_charge.xlsx,5Ah|DT-charge|1ohm|aug|6,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm7_charge.xlsx,1ohm7_charge.xlsx,5Ah|DT-charge|1ohm|aug|7,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm8_charge.xlsx,1ohm8_charge.xlsx,5Ah|DT-charge|1ohm|aug|8,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/DT/1ohm9_charge.xlsx,1ohm9_charge.xlsx,5Ah|DT-charge|1ohm|aug|9,5Ah|DT-charge|1ohm|aug,2,2,1
+augmentation-family-safe,severity,2,data/5Ah/GZ/0.01Ω_5.xlsx,0.01Ω_5.xlsx,5Ah|GZ|0.01ohm|raw|5,raw_file|0.01Ω_5.xlsx,4,4,1
+augmentation-family-safe,severity,2,data/5Ah/GZ/0.01Ω_7.xlsx,0.01Ω_7.xlsx,5Ah|GZ|0.01ohm|raw|7,raw_file|0.01Ω_7.xlsx,4,4,1
+augmentation-family-safe,severity,2,data/5Ah/GZ/0.01Ω_8.xlsx,0.01Ω_8.xlsx,5Ah|GZ|0.01ohm|raw|8,raw_file|0.01Ω_8.xlsx,4,4,1
+augmentation-family-safe,severity,2,data/5Ah/GZ/0.1Ω_3.xlsx,0.1Ω_3.xlsx,5Ah|GZ|0.1ohm|raw|3,raw_file|0.1Ω_3.xlsx,3,3,1
+augmentation-family-safe,severity,2,data/5Ah/GZ/0.1Ω_9.xlsx,0.1Ω_9.xlsx,5Ah|GZ|0.1ohm|raw|9,raw_file|0.1Ω_9.xlsx,3,3,1
+augmentation-family-safe,severity,2,data/5Ah/GZ/10Ω_5.xlsx,10Ω_5.xlsx,5Ah|GZ|10ohm|raw|5,raw_file|10Ω_5.xlsx,1,1,1
+augmentation-family-safe,severity,2,data/5Ah/Normal/Normal_99.xlsx,Normal_99.xlsx,5Ah|unknown|Normal|raw|99,raw_file|Normal_99.xlsx,0,0,1
+augmentation-family-safe,severity,2,data/5Ah/Normal/Normal_d5.xlsx,Normal_d5.xlsx,5Ah|unknown|Normal|raw|5,raw_file|Normal_d5.xlsx,0,0,1
+augmentation-family-safe,severity,2,data/5Ah/Normal/Normal_dY.xlsx,Normal_dY.xlsx,5Ah|unknown|Normal|raw|Normal_dY,raw_file|Normal_dY.xlsx,0,0,1
+augmentation-family-safe,severity,2,data/5Ah/Normal/Normal.xlsx,Normal.xlsx,5Ah|unknown|Normal|raw|Normal,raw_file|Normal.xlsx,0,0,1
+augmentation-family-safe,severity,2,data/5Ah/Normal/Normal4.xlsx,Normal4.xlsx,5Ah|unknown|Normal|raw|4,raw_file|Normal4.xlsx,0,2,0
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm1_charge.xlsx,0.1ohm1_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|1,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm10_charge.xlsx,0.1ohm10_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|10,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm2_charge.xlsx,0.1ohm2_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|2,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm3_charge.xlsx,0.1ohm3_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|3,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm4_charge.xlsx,0.1ohm4_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|4,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm5_charge.xlsx,0.1ohm5_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|5,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm6_charge.xlsx,0.1ohm6_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|6,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm7_charge.xlsx,0.1ohm7_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|7,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm8_charge.xlsx,0.1ohm8_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|8,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/0.1ohm9_charge.xlsx,0.1ohm9_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|9,5Ah|DT-charge|0.1ohm|aug,3,3,1
+augmentation-family-safe,severity,3,data/5Ah/DT/10Ω_50SOC -4.xlsx,10Ω_50SOC -4.xlsx,5Ah|DT|10ohm|raw|4,raw_file|10Ω_50SOC -4.xlsx,1,1,1
+augmentation-family-safe,severity,3,data/5Ah/DT/10Ω_70SOC -3.xlsx,10Ω_70SOC -3.xlsx,5Ah|DT|10ohm|raw|3,raw_file|10Ω_70SOC -3.xlsx,1,1,1
+augmentation-family-safe,severity,3,data/5Ah/DT/10Ω_70SOC -5.xlsx,10Ω_70SOC -5.xlsx,5Ah|DT|10ohm|raw|5,raw_file|10Ω_70SOC -5.xlsx,1,1,1
+augmentation-family-safe,severity,3,data/5Ah/DT/10Ω_90SOC -5.xlsx,10Ω_90SOC -5.xlsx,5Ah|DT|10ohm|raw|5,raw_file|10Ω_90SOC -5.xlsx,1,1,1
+augmentation-family-safe,severity,3,data/5Ah/DT/1Ω_70SOC - 1.xlsx,1Ω_70SOC - 1.xlsx,5Ah|DT|1ohm|raw|1,raw_file|1Ω_70SOC - 1.xlsx,2,2,1
+augmentation-family-safe,severity,3,data/5Ah/DT/1Ω_70SOC - 3.xlsx,1Ω_70SOC - 3.xlsx,5Ah|DT|1ohm|raw|3,raw_file|1Ω_70SOC - 3.xlsx,2,2,1
+augmentation-family-safe,severity,3,data/5Ah/DT/1Ω12.xlsx,1Ω12.xlsx,5Ah|DT|1ohm|raw|12,raw_file|1Ω12.xlsx,2,2,1
+augmentation-family-safe,severity,3,data/5Ah/GZ/0.01Ω_3.xlsx,0.01Ω_3.xlsx,5Ah|GZ|0.01ohm|raw|3,raw_file|0.01Ω_3.xlsx,4,4,1
+augmentation-family-safe,severity,3,data/5Ah/GZ/0.01Ω_99.xlsx,0.01Ω_99.xlsx,5Ah|GZ|0.01ohm|raw|99,raw_file|0.01Ω_99.xlsx,4,4,1
+augmentation-family-safe,severity,3,data/5Ah/GZ/10Ω_3.xlsx,10Ω_3.xlsx,5Ah|GZ|10ohm|raw|3,raw_file|10Ω_3.xlsx,1,1,1
+augmentation-family-safe,severity,3,data/5Ah/GZ/10Ω_4.xlsx,10Ω_4.xlsx,5Ah|GZ|10ohm|raw|4,raw_file|10Ω_4.xlsx,1,1,1
+augmentation-family-safe,severity,3,data/5Ah/GZ/10Ω_Y.xlsx,10Ω_Y.xlsx,5Ah|GZ|10ohm|raw|10,raw_file|10Ω_Y.xlsx,1,1,1
+augmentation-family-safe,severity,3,data/5Ah/GZ/1Ω_4.xlsx,1Ω_4.xlsx,5Ah|GZ|1ohm|raw|4,raw_file|1Ω_4.xlsx,2,2,1
+augmentation-family-safe,severity,3,data/5Ah/GZ/1Ω_7.xlsx,1Ω_7.xlsx,5Ah|GZ|1ohm|raw|7,raw_file|1Ω_7.xlsx,2,2,1
+augmentation-family-safe,severity,3,data/5Ah/Normal/Normal_7.xlsx,Normal_7.xlsx,5Ah|unknown|Normal|raw|7,raw_file|Normal_7.xlsx,0,0,1
+augmentation-family-safe,severity,3,data/5Ah/Normal/Normal_d12.xlsx,Normal_d12.xlsx,5Ah|unknown|Normal|raw|12,raw_file|Normal_d12.xlsx,0,2,0
+augmentation-family-safe,severity,3,data/5Ah/Normal/Normal_d4.xlsx,Normal_d4.xlsx,5Ah|unknown|Normal|raw|4,raw_file|Normal_d4.xlsx,0,0,1
+augmentation-family-safe,severity,3,data/5Ah/Normal/Normal_d6.xlsx,Normal_d6.xlsx,5Ah|unknown|Normal|raw|6,raw_file|Normal_d6.xlsx,0,0,1
+augmentation-family-safe,severity,3,data/5Ah/Normal/Normal_d9.xlsx,Normal_d9.xlsx,5Ah|unknown|Normal|raw|9,raw_file|Normal_d9.xlsx,0,0,1
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm1_charge.xlsx,10ohm1_charge.xlsx,5Ah|DT-charge|10ohm|aug|1,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm10_charge.xlsx,10ohm10_charge.xlsx,5Ah|DT-charge|10ohm|aug|10,5Ah|DT-charge|10ohm|aug,1,2,0
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm2_charge.xlsx,10ohm2_charge.xlsx,5Ah|DT-charge|10ohm|aug|2,5Ah|DT-charge|10ohm|aug,1,2,0
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm3_charge.xlsx,10ohm3_charge.xlsx,5Ah|DT-charge|10ohm|aug|3,5Ah|DT-charge|10ohm|aug,1,2,0
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm4_charge.xlsx,10ohm4_charge.xlsx,5Ah|DT-charge|10ohm|aug|4,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm5_charge.xlsx,10ohm5_charge.xlsx,5Ah|DT-charge|10ohm|aug|5,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm6_charge.xlsx,10ohm6_charge.xlsx,5Ah|DT-charge|10ohm|aug|6,5Ah|DT-charge|10ohm|aug,1,2,0
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm7_charge.xlsx,10ohm7_charge.xlsx,5Ah|DT-charge|10ohm|aug|7,5Ah|DT-charge|10ohm|aug,1,2,0
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm8_charge.xlsx,10ohm8_charge.xlsx,5Ah|DT-charge|10ohm|aug|8,5Ah|DT-charge|10ohm|aug,1,1,1
+augmentation-family-safe,severity,4,data/5Ah/DT/10ohm9_charge.xlsx,10ohm9_charge.xlsx,5Ah|DT-charge|10ohm|aug|9,5Ah|DT-charge|10ohm|aug,1,2,0
+augmentation-family-safe,severity,4,data/5Ah/DT/1Ω16.xlsx,1Ω16.xlsx,5Ah|DT|1ohm|raw|16,raw_file|1Ω16.xlsx,2,2,1
+augmentation-family-safe,severity,4,data/5Ah/DT/1Ω18.xlsx,1Ω18.xlsx,5Ah|DT|1ohm|raw|18,raw_file|1Ω18.xlsx,2,2,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/0.01Ω_4.xlsx,0.01Ω_4.xlsx,5Ah|GZ|0.01ohm|raw|4,raw_file|0.01Ω_4.xlsx,4,4,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/0.01Ω_9.xlsx,0.01Ω_9.xlsx,5Ah|GZ|0.01ohm|raw|9,raw_file|0.01Ω_9.xlsx,4,4,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/0.01Ω_Y.xlsx,0.01Ω_Y.xlsx,5Ah|GZ|0.01ohm|raw|01,raw_file|0.01Ω_Y.xlsx,4,4,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/0.1Ω_4.xlsx,0.1Ω_4.xlsx,5Ah|GZ|0.1ohm|raw|4,raw_file|0.1Ω_4.xlsx,3,3,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/0.1Ω_99.xlsx,0.1Ω_99.xlsx,5Ah|GZ|0.1ohm|raw|99,raw_file|0.1Ω_99.xlsx,3,3,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/0.1Ω_Y.xlsx,0.1Ω_Y.xlsx,5Ah|GZ|0.1ohm|raw|1,raw_file|0.1Ω_Y.xlsx,3,3,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/1Ω_1.xlsx,1Ω_1.xlsx,5Ah|GZ|1ohm|raw|1,raw_file|1Ω_1.xlsx,2,2,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/1Ω_3.xlsx,1Ω_3.xlsx,5Ah|GZ|1ohm|raw|3,raw_file|1Ω_3.xlsx,2,2,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/1Ω_8.xlsx,1Ω_8.xlsx,5Ah|GZ|1ohm|raw|8,raw_file|1Ω_8.xlsx,2,2,1
+augmentation-family-safe,severity,4,data/5Ah/GZ/1Ω_99.xlsx,1Ω_99.xlsx,5Ah|GZ|1ohm|raw|99,raw_file|1Ω_99.xlsx,2,2,1
+augmentation-family-safe,severity,4,data/5Ah/Normal/Normal_2.xlsx,Normal_2.xlsx,5Ah|unknown|Normal|raw|2,raw_file|Normal_2.xlsx,0,0,1
+augmentation-family-safe,severity,4,data/5Ah/Normal/Normal_4.xlsx,Normal_4.xlsx,5Ah|unknown|Normal|raw|4,raw_file|Normal_4.xlsx,0,0,1
+augmentation-family-safe,severity,4,data/5Ah/Normal/Normal_8.xlsx,Normal_8.xlsx,5Ah|unknown|Normal|raw|8,raw_file|Normal_8.xlsx,0,0,1
+augmentation-family-safe,severity,4,data/5Ah/Normal/Normal_9.xlsx,Normal_9.xlsx,5Ah|unknown|Normal|raw|9,raw_file|Normal_9.xlsx,0,0,1
+augmentation-family-safe,severity,4,data/5Ah/Normal/Normal_d15.xlsx,Normal_d15.xlsx,5Ah|unknown|Normal|raw|15,raw_file|Normal_d15.xlsx,0,0,1
+augmentation-family-safe,severity,4,data/5Ah/Normal/Normal3.xlsx,Normal3.xlsx,5Ah|unknown|Normal|raw|3,raw_file|Normal3.xlsx,0,0,1
+augmentation-family-safe,severity,5,data/5Ah/DT/0.01Ω_70SOC - Y.xlsx,0.01Ω_70SOC - Y.xlsx,5Ah|DT|0.01ohm|raw|70,raw_file|0.01Ω_70SOC - Y.xlsx,4,4,1
+augmentation-family-safe,severity,5,data/5Ah/DT/0.1Ω_70SOC - 2.xlsx,0.1Ω_70SOC - 2.xlsx,5Ah|DT|0.1ohm|raw|2,raw_file|0.1Ω_70SOC - 2.xlsx,3,3,1
+augmentation-family-safe,severity,5,data/5Ah/DT/10Ω_50SOC -2.xlsx,10Ω_50SOC -2.xlsx,5Ah|DT|10ohm|raw|2,raw_file|10Ω_50SOC -2.xlsx,1,1,1
+augmentation-family-safe,severity,5,data/5Ah/DT/10Ω_50SOC -Y.xlsx,10Ω_50SOC -Y.xlsx,5Ah|DT|10ohm|raw|50,raw_file|10Ω_50SOC -Y.xlsx,1,1,1
+augmentation-family-safe,severity,5,data/5Ah/DT/10Ω_90SOC -3.xlsx,10Ω_90SOC -3.xlsx,5Ah|DT|10ohm|raw|3,raw_file|10Ω_90SOC -3.xlsx,1,1,1
+augmentation-family-safe,severity,5,data/5Ah/DT/1Ω_70SOC - 2.xlsx,1Ω_70SOC - 2.xlsx,5Ah|DT|1ohm|raw|2,raw_file|1Ω_70SOC - 2.xlsx,2,2,1
+augmentation-family-safe,severity,5,data/5Ah/DT/1Ω13.xlsx,1Ω13.xlsx,5Ah|DT|1ohm|raw|13,raw_file|1Ω13.xlsx,2,2,1
+augmentation-family-safe,severity,5,data/5Ah/DT/1Ω14.xlsx,1Ω14.xlsx,5Ah|DT|1ohm|raw|14,raw_file|1Ω14.xlsx,2,2,1
+augmentation-family-safe,severity,5,data/5Ah/DT/1Ω15.xlsx,1Ω15.xlsx,5Ah|DT|1ohm|raw|15,raw_file|1Ω15.xlsx,2,2,1
+augmentation-family-safe,severity,5,data/5Ah/DT/1Ω17.xlsx,1Ω17.xlsx,5Ah|DT|1ohm|raw|17,raw_file|1Ω17.xlsx,2,2,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/0.01Ω_2.xlsx,0.01Ω_2.xlsx,5Ah|GZ|0.01ohm|raw|2,raw_file|0.01Ω_2.xlsx,4,4,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/0.01Ω_6.xlsx,0.01Ω_6.xlsx,5Ah|GZ|0.01ohm|raw|6,raw_file|0.01Ω_6.xlsx,4,4,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/0.1Ω_2.xlsx,0.1Ω_2.xlsx,5Ah|GZ|0.1ohm|raw|2,raw_file|0.1Ω_2.xlsx,3,3,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/0.1Ω_8.xlsx,0.1Ω_8.xlsx,5Ah|GZ|0.1ohm|raw|8,raw_file|0.1Ω_8.xlsx,3,3,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/10Ω_10.xlsx,10Ω_10.xlsx,5Ah|GZ|10ohm|raw|10,raw_file|10Ω_10.xlsx,1,1,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/10Ω_2.xlsx,10Ω_2.xlsx,5Ah|GZ|10ohm|raw|2,raw_file|10Ω_2.xlsx,1,1,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/10Ω_7.xlsx,10Ω_7.xlsx,5Ah|GZ|10ohm|raw|7,raw_file|10Ω_7.xlsx,1,1,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/10Ω_8.xlsx,10Ω_8.xlsx,5Ah|GZ|10ohm|raw|8,raw_file|10Ω_8.xlsx,1,1,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/10Ω_9.xlsx,10Ω_9.xlsx,5Ah|GZ|10ohm|raw|9,raw_file|10Ω_9.xlsx,1,1,1
+augmentation-family-safe,severity,5,data/5Ah/GZ/1Ω_5.xlsx,1Ω_5.xlsx,5Ah|GZ|1ohm|raw|5,raw_file|1Ω_5.xlsx,2,2,1
+augmentation-family-safe,severity,5,data/5Ah/Normal/Normal_3.xlsx,Normal_3.xlsx,5Ah|unknown|Normal|raw|3,raw_file|Normal_3.xlsx,0,0,1
+augmentation-family-safe,severity,5,data/5Ah/Normal/Normal_5.xlsx,Normal_5.xlsx,5Ah|unknown|Normal|raw|5,raw_file|Normal_5.xlsx,0,0,1
+augmentation-family-safe,severity,5,data/5Ah/Normal/Normal_6.xlsx,Normal_6.xlsx,5Ah|unknown|Normal|raw|6,raw_file|Normal_6.xlsx,0,0,1
+augmentation-family-safe,severity,5,data/5Ah/Normal/Normal_d3.xlsx,Normal_d3.xlsx,5Ah|unknown|Normal|raw|3,raw_file|Normal_d3.xlsx,0,0,1
+augmentation-family-safe,severity,5,data/5Ah/Normal/Normal_d8.xlsx,Normal_d8.xlsx,5Ah|unknown|Normal|raw|8,raw_file|Normal_d8.xlsx,0,0,1
+augmentation-family-safe,severity,5,data/5Ah/Normal/Normal2.xlsx,Normal2.xlsx,5Ah|unknown|Normal|raw|2,raw_file|Normal2.xlsx,0,2,0
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm1_charge.xlsx,0.01ohm1_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|1,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm10_charge.xlsx,0.01ohm10_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|10,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm2_charge.xlsx,0.01ohm2_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|2,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm3_charge.xlsx,0.01ohm3_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|3,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm4_charge.xlsx,0.01ohm4_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|4,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm5_charge.xlsx,0.01ohm5_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|5,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm6_charge.xlsx,0.01ohm6_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|6,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm7_charge.xlsx,0.01ohm7_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|7,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm8_charge.xlsx,0.01ohm8_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|8,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.01ohm9_charge.xlsx,0.01ohm9_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|9,5Ah|DT-charge|0.01ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm1_charge.xlsx,0.1ohm1_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|1,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm10_charge.xlsx,0.1ohm10_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|10,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm2_charge.xlsx,0.1ohm2_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|2,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm3_charge.xlsx,0.1ohm3_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|3,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm4_charge.xlsx,0.1ohm4_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|4,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm5_charge.xlsx,0.1ohm5_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|5,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm6_charge.xlsx,0.1ohm6_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|6,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm7_charge.xlsx,0.1ohm7_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|7,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm8_charge.xlsx,0.1ohm8_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|8,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/DT/0.1ohm9_charge.xlsx,0.1ohm9_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|9,5Ah|DT-charge|0.1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_2.xlsx,Normal_2.xlsx,5Ah|unknown|Normal|raw|2,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_3.xlsx,Normal_3.xlsx,5Ah|unknown|Normal|raw|3,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_4.xlsx,Normal_4.xlsx,5Ah|unknown|Normal|raw|4,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_5.xlsx,Normal_5.xlsx,5Ah|unknown|Normal|raw|5,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_6.xlsx,Normal_6.xlsx,5Ah|unknown|Normal|raw|6,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_7.xlsx,Normal_7.xlsx,5Ah|unknown|Normal|raw|7,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_8.xlsx,Normal_8.xlsx,5Ah|unknown|Normal|raw|8,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_9.xlsx,Normal_9.xlsx,5Ah|unknown|Normal|raw|9,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_99.xlsx,Normal_99.xlsx,5Ah|unknown|Normal|raw|99,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d10.xlsx,Normal_d10.xlsx,5Ah|unknown|Normal|raw|10,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d12.xlsx,Normal_d12.xlsx,5Ah|unknown|Normal|raw|12,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d13.xlsx,Normal_d13.xlsx,5Ah|unknown|Normal|raw|13,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d14.xlsx,Normal_d14.xlsx,5Ah|unknown|Normal|raw|14,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d15.xlsx,Normal_d15.xlsx,5Ah|unknown|Normal|raw|15,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d2.xlsx,Normal_d2.xlsx,5Ah|unknown|Normal|raw|2,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d3.xlsx,Normal_d3.xlsx,5Ah|unknown|Normal|raw|3,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d4.xlsx,Normal_d4.xlsx,5Ah|unknown|Normal|raw|4,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d5.xlsx,Normal_d5.xlsx,5Ah|unknown|Normal|raw|5,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d6.xlsx,Normal_d6.xlsx,5Ah|unknown|Normal|raw|6,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d7.xlsx,Normal_d7.xlsx,5Ah|unknown|Normal|raw|7,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d8.xlsx,Normal_d8.xlsx,5Ah|unknown|Normal|raw|8,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal_d9.xlsx,Normal_d9.xlsx,5Ah|unknown|Normal|raw|9,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal2.xlsx,Normal2.xlsx,5Ah|unknown|Normal|raw|2,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal3.xlsx,Normal3.xlsx,5Ah|unknown|Normal|raw|3,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,1,data/5Ah/Normal/Normal4.xlsx,Normal4.xlsx,5Ah|unknown|Normal|raw|4,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm1_charge.xlsx,10ohm1_charge.xlsx,5Ah|DT-charge|10ohm|aug|1,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm10_charge.xlsx,10ohm10_charge.xlsx,5Ah|DT-charge|10ohm|aug|10,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm2_charge.xlsx,10ohm2_charge.xlsx,5Ah|DT-charge|10ohm|aug|2,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm3_charge.xlsx,10ohm3_charge.xlsx,5Ah|DT-charge|10ohm|aug|3,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm4_charge.xlsx,10ohm4_charge.xlsx,5Ah|DT-charge|10ohm|aug|4,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm5_charge.xlsx,10ohm5_charge.xlsx,5Ah|DT-charge|10ohm|aug|5,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm6_charge.xlsx,10ohm6_charge.xlsx,5Ah|DT-charge|10ohm|aug|6,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm7_charge.xlsx,10ohm7_charge.xlsx,5Ah|DT-charge|10ohm|aug|7,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm8_charge.xlsx,10ohm8_charge.xlsx,5Ah|DT-charge|10ohm|aug|8,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10ohm9_charge.xlsx,10ohm9_charge.xlsx,5Ah|DT-charge|10ohm|aug|9,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_30SOC -2.xlsx,10Ω_30SOC -2.xlsx,5Ah|DT|10ohm|raw|2,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_30SOC -3.xlsx,10Ω_30SOC -3.xlsx,5Ah|DT|10ohm|raw|3,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_30SOC -4.xlsx,10Ω_30SOC -4.xlsx,5Ah|DT|10ohm|raw|4,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_30SOC -5.xlsx,10Ω_30SOC -5.xlsx,5Ah|DT|10ohm|raw|5,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_30SOC -Y.xlsx,10Ω_30SOC -Y.xlsx,5Ah|DT|10ohm|raw|30,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_50SOC -2.xlsx,10Ω_50SOC -2.xlsx,5Ah|DT|10ohm|raw|2,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_50SOC -3.xlsx,10Ω_50SOC -3.xlsx,5Ah|DT|10ohm|raw|3,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_50SOC -4.xlsx,10Ω_50SOC -4.xlsx,5Ah|DT|10ohm|raw|4,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_50SOC -5.xlsx,10Ω_50SOC -5.xlsx,5Ah|DT|10ohm|raw|5,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_50SOC -6.xlsx,10Ω_50SOC -6.xlsx,5Ah|DT|10ohm|raw|6,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_50SOC -Y.xlsx,10Ω_50SOC -Y.xlsx,5Ah|DT|10ohm|raw|50,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_70SOC -2.xlsx,10Ω_70SOC -2.xlsx,5Ah|DT|10ohm|raw|2,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_70SOC -3.xlsx,10Ω_70SOC -3.xlsx,5Ah|DT|10ohm|raw|3,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_70SOC -4.xlsx,10Ω_70SOC -4.xlsx,5Ah|DT|10ohm|raw|4,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_70SOC -5.xlsx,10Ω_70SOC -5.xlsx,5Ah|DT|10ohm|raw|5,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_70SOC -Y.xlsx,10Ω_70SOC -Y.xlsx,5Ah|DT|10ohm|raw|70,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_90SOC -2.xlsx,10Ω_90SOC -2.xlsx,5Ah|DT|10ohm|raw|2,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_90SOC -3.xlsx,10Ω_90SOC -3.xlsx,5Ah|DT|10ohm|raw|3,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_90SOC -4.xlsx,10Ω_90SOC -4.xlsx,5Ah|DT|10ohm|raw|4,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,2,data/5Ah/DT/10Ω_90SOC -5.xlsx,10Ω_90SOC -5.xlsx,5Ah|DT|10ohm|raw|5,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/0soc 1ohm1_charge.xlsx,0soc 1ohm1_charge.xlsx,5Ah|DT-charge|1ohm|aug|1,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm10_charge.xlsx,1ohm10_charge.xlsx,5Ah|DT-charge|1ohm|aug|10,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm2_charge.xlsx,1ohm2_charge.xlsx,5Ah|DT-charge|1ohm|aug|2,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm3_charge.xlsx,1ohm3_charge.xlsx,5Ah|DT-charge|1ohm|aug|3,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm4_charge.xlsx,1ohm4_charge.xlsx,5Ah|DT-charge|1ohm|aug|4,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm5_charge.xlsx,1ohm5_charge.xlsx,5Ah|DT-charge|1ohm|aug|5,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm6_charge.xlsx,1ohm6_charge.xlsx,5Ah|DT-charge|1ohm|aug|6,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm7_charge.xlsx,1ohm7_charge.xlsx,5Ah|DT-charge|1ohm|aug|7,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm8_charge.xlsx,1ohm8_charge.xlsx,5Ah|DT-charge|1ohm|aug|8,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1ohm9_charge.xlsx,1ohm9_charge.xlsx,5Ah|DT-charge|1ohm|aug|9,5Ah|DT-charge|1ohm|aug,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω_70SOC - 1.xlsx,1Ω_70SOC - 1.xlsx,5Ah|DT|1ohm|raw|1,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω_70SOC - 2.xlsx,1Ω_70SOC - 2.xlsx,5Ah|DT|1ohm|raw|2,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω_70SOC - 3.xlsx,1Ω_70SOC - 3.xlsx,5Ah|DT|1ohm|raw|3,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω12.xlsx,1Ω12.xlsx,5Ah|DT|1ohm|raw|12,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω13.xlsx,1Ω13.xlsx,5Ah|DT|1ohm|raw|13,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω14.xlsx,1Ω14.xlsx,5Ah|DT|1ohm|raw|14,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω15.xlsx,1Ω15.xlsx,5Ah|DT|1ohm|raw|15,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω16.xlsx,1Ω16.xlsx,5Ah|DT|1ohm|raw|16,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω17.xlsx,1Ω17.xlsx,5Ah|DT|1ohm|raw|17,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω18.xlsx,1Ω18.xlsx,5Ah|DT|1ohm|raw|18,5Ah|DT|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω19.xlsx,1Ω19.xlsx,5Ah|DT|1ohm|raw|19,5Ah|DT|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω20.xlsx,1Ω20.xlsx,5Ah|DT|1ohm|raw|20,5Ah|DT|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,3,data/5Ah/DT/1Ω21.xlsx,1Ω21.xlsx,5Ah|DT|1ohm|raw|21,5Ah|DT|1ohm|raw,1,0,0
+strict-protocol-family-stress,binary,4,data/5Ah/DT/0.1Ω_70SOC - 1.xlsx,0.1Ω_70SOC - 1.xlsx,5Ah|DT|0.1ohm|raw|1,5Ah|DT|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/DT/0.1Ω_70SOC - 2.xlsx,0.1Ω_70SOC - 2.xlsx,5Ah|DT|0.1ohm|raw|2,5Ah|DT|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_2.xlsx,0.01Ω_2.xlsx,5Ah|GZ|0.01ohm|raw|2,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_3.xlsx,0.01Ω_3.xlsx,5Ah|GZ|0.01ohm|raw|3,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_4.xlsx,0.01Ω_4.xlsx,5Ah|GZ|0.01ohm|raw|4,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_5.xlsx,0.01Ω_5.xlsx,5Ah|GZ|0.01ohm|raw|5,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_6.xlsx,0.01Ω_6.xlsx,5Ah|GZ|0.01ohm|raw|6,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_7.xlsx,0.01Ω_7.xlsx,5Ah|GZ|0.01ohm|raw|7,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_8.xlsx,0.01Ω_8.xlsx,5Ah|GZ|0.01ohm|raw|8,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_9.xlsx,0.01Ω_9.xlsx,5Ah|GZ|0.01ohm|raw|9,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_99.xlsx,0.01Ω_99.xlsx,5Ah|GZ|0.01ohm|raw|99,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/0.01Ω_Y.xlsx,0.01Ω_Y.xlsx,5Ah|GZ|0.01ohm|raw|01,5Ah|GZ|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_10.xlsx,10Ω_10.xlsx,5Ah|GZ|10ohm|raw|10,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_2.xlsx,10Ω_2.xlsx,5Ah|GZ|10ohm|raw|2,5Ah|GZ|10ohm|raw,1,0,0
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_3.xlsx,10Ω_3.xlsx,5Ah|GZ|10ohm|raw|3,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_4.xlsx,10Ω_4.xlsx,5Ah|GZ|10ohm|raw|4,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_5.xlsx,10Ω_5.xlsx,5Ah|GZ|10ohm|raw|5,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_6.xlsx,10Ω_6.xlsx,5Ah|GZ|10ohm|raw|6,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_7.xlsx,10Ω_7.xlsx,5Ah|GZ|10ohm|raw|7,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_8.xlsx,10Ω_8.xlsx,5Ah|GZ|10ohm|raw|8,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_9.xlsx,10Ω_9.xlsx,5Ah|GZ|10ohm|raw|9,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/GZ/10Ω_Y.xlsx,10Ω_Y.xlsx,5Ah|GZ|10ohm|raw|10,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,binary,4,data/5Ah/Normal/Normal_dY.xlsx,Normal_dY.xlsx,5Ah|unknown|Normal|raw|Normal_dY,5Ah|unknown|Normal|raw|Normal_dY,0,0,1
+strict-protocol-family-stress,binary,5,data/5Ah/DT/0.01Ω_70SOC - Y.xlsx,0.01Ω_70SOC - Y.xlsx,5Ah|DT|0.01ohm|raw|70,5Ah|DT|0.01ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_2.xlsx,0.1Ω_2.xlsx,5Ah|GZ|0.1ohm|raw|2,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_3.xlsx,0.1Ω_3.xlsx,5Ah|GZ|0.1ohm|raw|3,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_4.xlsx,0.1Ω_4.xlsx,5Ah|GZ|0.1ohm|raw|4,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_5.xlsx,0.1Ω_5.xlsx,5Ah|GZ|0.1ohm|raw|5,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_6.xlsx,0.1Ω_6.xlsx,5Ah|GZ|0.1ohm|raw|6,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_7.xlsx,0.1Ω_7.xlsx,5Ah|GZ|0.1ohm|raw|7,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_8.xlsx,0.1Ω_8.xlsx,5Ah|GZ|0.1ohm|raw|8,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_9.xlsx,0.1Ω_9.xlsx,5Ah|GZ|0.1ohm|raw|9,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_99.xlsx,0.1Ω_99.xlsx,5Ah|GZ|0.1ohm|raw|99,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/0.1Ω_Y.xlsx,0.1Ω_Y.xlsx,5Ah|GZ|0.1ohm|raw|1,5Ah|GZ|0.1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_1.xlsx,1Ω_1.xlsx,5Ah|GZ|1ohm|raw|1,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_2.xlsx,1Ω_2.xlsx,5Ah|GZ|1ohm|raw|2,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_3.xlsx,1Ω_3.xlsx,5Ah|GZ|1ohm|raw|3,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_4.xlsx,1Ω_4.xlsx,5Ah|GZ|1ohm|raw|4,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_5.xlsx,1Ω_5.xlsx,5Ah|GZ|1ohm|raw|5,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_6.xlsx,1Ω_6.xlsx,5Ah|GZ|1ohm|raw|6,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_7.xlsx,1Ω_7.xlsx,5Ah|GZ|1ohm|raw|7,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_8.xlsx,1Ω_8.xlsx,5Ah|GZ|1ohm|raw|8,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_9.xlsx,1Ω_9.xlsx,5Ah|GZ|1ohm|raw|9,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/GZ/1Ω_99.xlsx,1Ω_99.xlsx,5Ah|GZ|1ohm|raw|99,5Ah|GZ|1ohm|raw,1,1,1
+strict-protocol-family-stress,binary,5,data/5Ah/Normal/Normal.xlsx,Normal.xlsx,5Ah|unknown|Normal|raw|Normal,5Ah|unknown|Normal|raw|Normal,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/DT/0.1Ω_70SOC - 1.xlsx,0.1Ω_70SOC - 1.xlsx,5Ah|DT|0.1ohm|raw|1,5Ah|DT|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,1,data/5Ah/DT/0.1Ω_70SOC - 2.xlsx,0.1Ω_70SOC - 2.xlsx,5Ah|DT|0.1ohm|raw|2,5Ah|DT|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_2.xlsx,Normal_2.xlsx,5Ah|unknown|Normal|raw|2,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_3.xlsx,Normal_3.xlsx,5Ah|unknown|Normal|raw|3,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_4.xlsx,Normal_4.xlsx,5Ah|unknown|Normal|raw|4,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_5.xlsx,Normal_5.xlsx,5Ah|unknown|Normal|raw|5,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_6.xlsx,Normal_6.xlsx,5Ah|unknown|Normal|raw|6,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_7.xlsx,Normal_7.xlsx,5Ah|unknown|Normal|raw|7,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_8.xlsx,Normal_8.xlsx,5Ah|unknown|Normal|raw|8,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_9.xlsx,Normal_9.xlsx,5Ah|unknown|Normal|raw|9,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_99.xlsx,Normal_99.xlsx,5Ah|unknown|Normal|raw|99,5Ah|unknown|Normal|raw,0,1,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d10.xlsx,Normal_d10.xlsx,5Ah|unknown|Normal|raw|10,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d12.xlsx,Normal_d12.xlsx,5Ah|unknown|Normal|raw|12,5Ah|unknown|Normal|raw,0,2,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d13.xlsx,Normal_d13.xlsx,5Ah|unknown|Normal|raw|13,5Ah|unknown|Normal|raw,0,2,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d14.xlsx,Normal_d14.xlsx,5Ah|unknown|Normal|raw|14,5Ah|unknown|Normal|raw,0,2,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d15.xlsx,Normal_d15.xlsx,5Ah|unknown|Normal|raw|15,5Ah|unknown|Normal|raw,0,2,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d2.xlsx,Normal_d2.xlsx,5Ah|unknown|Normal|raw|2,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d3.xlsx,Normal_d3.xlsx,5Ah|unknown|Normal|raw|3,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d4.xlsx,Normal_d4.xlsx,5Ah|unknown|Normal|raw|4,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d5.xlsx,Normal_d5.xlsx,5Ah|unknown|Normal|raw|5,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d6.xlsx,Normal_d6.xlsx,5Ah|unknown|Normal|raw|6,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d7.xlsx,Normal_d7.xlsx,5Ah|unknown|Normal|raw|7,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d8.xlsx,Normal_d8.xlsx,5Ah|unknown|Normal|raw|8,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal_d9.xlsx,Normal_d9.xlsx,5Ah|unknown|Normal|raw|9,5Ah|unknown|Normal|raw,0,0,1
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal2.xlsx,Normal2.xlsx,5Ah|unknown|Normal|raw|2,5Ah|unknown|Normal|raw,0,2,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal3.xlsx,Normal3.xlsx,5Ah|unknown|Normal|raw|3,5Ah|unknown|Normal|raw,0,2,0
+strict-protocol-family-stress,severity,1,data/5Ah/Normal/Normal4.xlsx,Normal4.xlsx,5Ah|unknown|Normal|raw|4,5Ah|unknown|Normal|raw,0,2,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_30SOC -2.xlsx,10Ω_30SOC -2.xlsx,5Ah|DT|10ohm|raw|2,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_30SOC -3.xlsx,10Ω_30SOC -3.xlsx,5Ah|DT|10ohm|raw|3,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_30SOC -4.xlsx,10Ω_30SOC -4.xlsx,5Ah|DT|10ohm|raw|4,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_30SOC -5.xlsx,10Ω_30SOC -5.xlsx,5Ah|DT|10ohm|raw|5,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_30SOC -Y.xlsx,10Ω_30SOC -Y.xlsx,5Ah|DT|10ohm|raw|30,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_50SOC -2.xlsx,10Ω_50SOC -2.xlsx,5Ah|DT|10ohm|raw|2,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_50SOC -3.xlsx,10Ω_50SOC -3.xlsx,5Ah|DT|10ohm|raw|3,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_50SOC -4.xlsx,10Ω_50SOC -4.xlsx,5Ah|DT|10ohm|raw|4,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_50SOC -5.xlsx,10Ω_50SOC -5.xlsx,5Ah|DT|10ohm|raw|5,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_50SOC -6.xlsx,10Ω_50SOC -6.xlsx,5Ah|DT|10ohm|raw|6,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_50SOC -Y.xlsx,10Ω_50SOC -Y.xlsx,5Ah|DT|10ohm|raw|50,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_70SOC -2.xlsx,10Ω_70SOC -2.xlsx,5Ah|DT|10ohm|raw|2,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_70SOC -3.xlsx,10Ω_70SOC -3.xlsx,5Ah|DT|10ohm|raw|3,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_70SOC -4.xlsx,10Ω_70SOC -4.xlsx,5Ah|DT|10ohm|raw|4,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_70SOC -5.xlsx,10Ω_70SOC -5.xlsx,5Ah|DT|10ohm|raw|5,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_70SOC -Y.xlsx,10Ω_70SOC -Y.xlsx,5Ah|DT|10ohm|raw|70,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_90SOC -2.xlsx,10Ω_90SOC -2.xlsx,5Ah|DT|10ohm|raw|2,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_90SOC -3.xlsx,10Ω_90SOC -3.xlsx,5Ah|DT|10ohm|raw|3,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_90SOC -4.xlsx,10Ω_90SOC -4.xlsx,5Ah|DT|10ohm|raw|4,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/DT/10Ω_90SOC -5.xlsx,10Ω_90SOC -5.xlsx,5Ah|DT|10ohm|raw|5,5Ah|DT|10ohm|raw,1,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_1.xlsx,1Ω_1.xlsx,5Ah|GZ|1ohm|raw|1,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_2.xlsx,1Ω_2.xlsx,5Ah|GZ|1ohm|raw|2,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_3.xlsx,1Ω_3.xlsx,5Ah|GZ|1ohm|raw|3,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_4.xlsx,1Ω_4.xlsx,5Ah|GZ|1ohm|raw|4,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_5.xlsx,1Ω_5.xlsx,5Ah|GZ|1ohm|raw|5,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_6.xlsx,1Ω_6.xlsx,5Ah|GZ|1ohm|raw|6,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_7.xlsx,1Ω_7.xlsx,5Ah|GZ|1ohm|raw|7,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_8.xlsx,1Ω_8.xlsx,5Ah|GZ|1ohm|raw|8,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_9.xlsx,1Ω_9.xlsx,5Ah|GZ|1ohm|raw|9,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/GZ/1Ω_99.xlsx,1Ω_99.xlsx,5Ah|GZ|1ohm|raw|99,5Ah|GZ|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,2,data/5Ah/Normal/Normal_dY.xlsx,Normal_dY.xlsx,5Ah|unknown|Normal|raw|Normal_dY,5Ah|unknown|Normal|raw|Normal_dY,0,0,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm1_charge.xlsx,0.01ohm1_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|1,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm10_charge.xlsx,0.01ohm10_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|10,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm2_charge.xlsx,0.01ohm2_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|2,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm3_charge.xlsx,0.01ohm3_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|3,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm4_charge.xlsx,0.01ohm4_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|4,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm5_charge.xlsx,0.01ohm5_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|5,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm6_charge.xlsx,0.01ohm6_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|6,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm7_charge.xlsx,0.01ohm7_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|7,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm8_charge.xlsx,0.01ohm8_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|8,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/0.01ohm9_charge.xlsx,0.01ohm9_charge.xlsx,5Ah|DT-charge|0.01ohm|aug|9,5Ah|DT-charge|0.01ohm|aug,4,3,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm1_charge.xlsx,10ohm1_charge.xlsx,5Ah|DT-charge|10ohm|aug|1,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm10_charge.xlsx,10ohm10_charge.xlsx,5Ah|DT-charge|10ohm|aug|10,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm2_charge.xlsx,10ohm2_charge.xlsx,5Ah|DT-charge|10ohm|aug|2,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm3_charge.xlsx,10ohm3_charge.xlsx,5Ah|DT-charge|10ohm|aug|3,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm4_charge.xlsx,10ohm4_charge.xlsx,5Ah|DT-charge|10ohm|aug|4,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm5_charge.xlsx,10ohm5_charge.xlsx,5Ah|DT-charge|10ohm|aug|5,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm6_charge.xlsx,10ohm6_charge.xlsx,5Ah|DT-charge|10ohm|aug|6,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm7_charge.xlsx,10ohm7_charge.xlsx,5Ah|DT-charge|10ohm|aug|7,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm8_charge.xlsx,10ohm8_charge.xlsx,5Ah|DT-charge|10ohm|aug|8,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/10ohm9_charge.xlsx,10ohm9_charge.xlsx,5Ah|DT-charge|10ohm|aug|9,5Ah|DT-charge|10ohm|aug,1,1,1
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω_70SOC - 1.xlsx,1Ω_70SOC - 1.xlsx,5Ah|DT|1ohm|raw|1,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω_70SOC - 2.xlsx,1Ω_70SOC - 2.xlsx,5Ah|DT|1ohm|raw|2,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω_70SOC - 3.xlsx,1Ω_70SOC - 3.xlsx,5Ah|DT|1ohm|raw|3,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω12.xlsx,1Ω12.xlsx,5Ah|DT|1ohm|raw|12,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω13.xlsx,1Ω13.xlsx,5Ah|DT|1ohm|raw|13,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω14.xlsx,1Ω14.xlsx,5Ah|DT|1ohm|raw|14,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω15.xlsx,1Ω15.xlsx,5Ah|DT|1ohm|raw|15,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω16.xlsx,1Ω16.xlsx,5Ah|DT|1ohm|raw|16,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω17.xlsx,1Ω17.xlsx,5Ah|DT|1ohm|raw|17,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω18.xlsx,1Ω18.xlsx,5Ah|DT|1ohm|raw|18,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω19.xlsx,1Ω19.xlsx,5Ah|DT|1ohm|raw|19,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω20.xlsx,1Ω20.xlsx,5Ah|DT|1ohm|raw|20,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,3,data/5Ah/DT/1Ω21.xlsx,1Ω21.xlsx,5Ah|DT|1ohm|raw|21,5Ah|DT|1ohm|raw,2,0,0
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm1_charge.xlsx,0.1ohm1_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|1,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm10_charge.xlsx,0.1ohm10_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|10,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm2_charge.xlsx,0.1ohm2_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|2,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm3_charge.xlsx,0.1ohm3_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|3,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm4_charge.xlsx,0.1ohm4_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|4,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm5_charge.xlsx,0.1ohm5_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|5,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm6_charge.xlsx,0.1ohm6_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|6,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm7_charge.xlsx,0.1ohm7_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|7,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm8_charge.xlsx,0.1ohm8_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|8,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0.1ohm9_charge.xlsx,0.1ohm9_charge.xlsx,5Ah|DT-charge|0.1ohm|aug|9,5Ah|DT-charge|0.1ohm|aug,3,3,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/0soc 1ohm1_charge.xlsx,0soc 1ohm1_charge.xlsx,5Ah|DT-charge|1ohm|aug|1,5Ah|DT-charge|1ohm|aug,2,1,0
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm10_charge.xlsx,1ohm10_charge.xlsx,5Ah|DT-charge|1ohm|aug|10,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm2_charge.xlsx,1ohm2_charge.xlsx,5Ah|DT-charge|1ohm|aug|2,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm3_charge.xlsx,1ohm3_charge.xlsx,5Ah|DT-charge|1ohm|aug|3,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm4_charge.xlsx,1ohm4_charge.xlsx,5Ah|DT-charge|1ohm|aug|4,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm5_charge.xlsx,1ohm5_charge.xlsx,5Ah|DT-charge|1ohm|aug|5,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm6_charge.xlsx,1ohm6_charge.xlsx,5Ah|DT-charge|1ohm|aug|6,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm7_charge.xlsx,1ohm7_charge.xlsx,5Ah|DT-charge|1ohm|aug|7,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm8_charge.xlsx,1ohm8_charge.xlsx,5Ah|DT-charge|1ohm|aug|8,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/DT/1ohm9_charge.xlsx,1ohm9_charge.xlsx,5Ah|DT-charge|1ohm|aug|9,5Ah|DT-charge|1ohm|aug,2,2,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_2.xlsx,0.01Ω_2.xlsx,5Ah|GZ|0.01ohm|raw|2,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_3.xlsx,0.01Ω_3.xlsx,5Ah|GZ|0.01ohm|raw|3,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_4.xlsx,0.01Ω_4.xlsx,5Ah|GZ|0.01ohm|raw|4,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_5.xlsx,0.01Ω_5.xlsx,5Ah|GZ|0.01ohm|raw|5,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_6.xlsx,0.01Ω_6.xlsx,5Ah|GZ|0.01ohm|raw|6,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_7.xlsx,0.01Ω_7.xlsx,5Ah|GZ|0.01ohm|raw|7,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_8.xlsx,0.01Ω_8.xlsx,5Ah|GZ|0.01ohm|raw|8,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_9.xlsx,0.01Ω_9.xlsx,5Ah|GZ|0.01ohm|raw|9,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_99.xlsx,0.01Ω_99.xlsx,5Ah|GZ|0.01ohm|raw|99,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,4,data/5Ah/GZ/0.01Ω_Y.xlsx,0.01Ω_Y.xlsx,5Ah|GZ|0.01ohm|raw|01,5Ah|GZ|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,5,data/5Ah/DT/0.01Ω_70SOC - Y.xlsx,0.01Ω_70SOC - Y.xlsx,5Ah|DT|0.01ohm|raw|70,5Ah|DT|0.01ohm|raw,4,4,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_2.xlsx,0.1Ω_2.xlsx,5Ah|GZ|0.1ohm|raw|2,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_3.xlsx,0.1Ω_3.xlsx,5Ah|GZ|0.1ohm|raw|3,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_4.xlsx,0.1Ω_4.xlsx,5Ah|GZ|0.1ohm|raw|4,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_5.xlsx,0.1Ω_5.xlsx,5Ah|GZ|0.1ohm|raw|5,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_6.xlsx,0.1Ω_6.xlsx,5Ah|GZ|0.1ohm|raw|6,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_7.xlsx,0.1Ω_7.xlsx,5Ah|GZ|0.1ohm|raw|7,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_8.xlsx,0.1Ω_8.xlsx,5Ah|GZ|0.1ohm|raw|8,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_9.xlsx,0.1Ω_9.xlsx,5Ah|GZ|0.1ohm|raw|9,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_99.xlsx,0.1Ω_99.xlsx,5Ah|GZ|0.1ohm|raw|99,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/0.1Ω_Y.xlsx,0.1Ω_Y.xlsx,5Ah|GZ|0.1ohm|raw|1,5Ah|GZ|0.1ohm|raw,3,3,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_10.xlsx,10Ω_10.xlsx,5Ah|GZ|10ohm|raw|10,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_2.xlsx,10Ω_2.xlsx,5Ah|GZ|10ohm|raw|2,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_3.xlsx,10Ω_3.xlsx,5Ah|GZ|10ohm|raw|3,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_4.xlsx,10Ω_4.xlsx,5Ah|GZ|10ohm|raw|4,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_5.xlsx,10Ω_5.xlsx,5Ah|GZ|10ohm|raw|5,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_6.xlsx,10Ω_6.xlsx,5Ah|GZ|10ohm|raw|6,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_7.xlsx,10Ω_7.xlsx,5Ah|GZ|10ohm|raw|7,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_8.xlsx,10Ω_8.xlsx,5Ah|GZ|10ohm|raw|8,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_9.xlsx,10Ω_9.xlsx,5Ah|GZ|10ohm|raw|9,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/GZ/10Ω_Y.xlsx,10Ω_Y.xlsx,5Ah|GZ|10ohm|raw|10,5Ah|GZ|10ohm|raw,1,1,1
+strict-protocol-family-stress,severity,5,data/5Ah/Normal/Normal.xlsx,Normal.xlsx,5Ah|unknown|Normal|raw|Normal,5Ah|unknown|Normal|raw|Normal,0,0,1

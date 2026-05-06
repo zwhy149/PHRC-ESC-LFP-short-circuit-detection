@@ -1,0 +1,14 @@
+{
+  "sourceRows": 143,
+  "targetRows": 89,
+  "features": 173,
+  "source5AhBinaryAccuracy": 1,
+  "source5AhSeverityAccuracy": 0.993006993006993,
+  "target100AhSourceOnlyBinaryAccuracy": 0.6292134831460674,
+  "target100AhSourceOnlySeverityAccuracy": 0.29213483146067415,
+  "target100AhTransferBinaryAccuracy": 0.9662921348314607,
+  "target100AhTransferSeverityAccuracy": 0.9438202247191011,
+  "sourceReadErrors": 0,
+  "targetReadErrors": 0,
+  "outRoot": "."
+}

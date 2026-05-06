@@ -1,0 +1,144 @@
+file,name,domain,class,class_id,family,source_type,tsne1,tsne2
+data/5Ah/DT/0.01ohm1_charge.xlsx,0.01ohm1_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|1,Synthetic/Augmented,-3.3624325,11.204046
+data/5Ah/DT/0.01ohm10_charge.xlsx,0.01ohm10_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|10,Synthetic/Augmented,-3.2713125,12.316421
+data/5Ah/DT/0.01ohm2_charge.xlsx,0.01ohm2_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|2,Synthetic/Augmented,-3.047202,11.255212
+data/5Ah/DT/0.01ohm3_charge.xlsx,0.01ohm3_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|3,Synthetic/Augmented,-3.2072215,12.176483
+data/5Ah/DT/0.01ohm4_charge.xlsx,0.01ohm4_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|4,Synthetic/Augmented,-3.3136475,13.020409
+data/5Ah/DT/0.01ohm5_charge.xlsx,0.01ohm5_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|5,Synthetic/Augmented,-3.8262336,13.684575
+data/5Ah/DT/0.01ohm6_charge.xlsx,0.01ohm6_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|6,Synthetic/Augmented,-4.4548907,14.642245
+data/5Ah/DT/0.01ohm7_charge.xlsx,0.01ohm7_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|7,Synthetic/Augmented,-5.5751452,14.288351
+data/5Ah/DT/0.01ohm8_charge.xlsx,0.01ohm8_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|8,Synthetic/Augmented,-5.599707,14.08584
+data/5Ah/DT/0.01ohm9_charge.xlsx,0.01ohm9_charge.xlsx,5Ah,0.01ohm,4,5Ah|DT-charge|0.01ohm|aug|9,Synthetic/Augmented,-3.998376,13.714526
+data/5Ah/DT/0.01Ω_70SOC - Y.xlsx,0.01Ω_70SOC - Y.xlsx,5Ah,0.01ohm,4,5Ah|DT|0.01ohm|raw|70,Real/Raw,-0.018501827,10.75016
+data/5Ah/DT/0.1ohm1_charge.xlsx,0.1ohm1_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|1,Synthetic/Augmented,-2.5381773,10.743366
+data/5Ah/DT/0.1ohm10_charge.xlsx,0.1ohm10_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|10,Synthetic/Augmented,-2.2516282,12.285146
+data/5Ah/DT/0.1ohm2_charge.xlsx,0.1ohm2_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|2,Synthetic/Augmented,-2.472402,10.81722
+data/5Ah/DT/0.1ohm3_charge.xlsx,0.1ohm3_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|3,Synthetic/Augmented,-2.2293248,12.537277
+data/5Ah/DT/0.1ohm4_charge.xlsx,0.1ohm4_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|4,Synthetic/Augmented,-2.391963,14.036062
+data/5Ah/DT/0.1ohm5_charge.xlsx,0.1ohm5_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|5,Synthetic/Augmented,-3.0209684,14.71222
+data/5Ah/DT/0.1ohm6_charge.xlsx,0.1ohm6_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|6,Synthetic/Augmented,-4.813086,15.142341
+data/5Ah/DT/0.1ohm7_charge.xlsx,0.1ohm7_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|7,Synthetic/Augmented,-5.6188526,14.642703
+data/5Ah/DT/0.1ohm8_charge.xlsx,0.1ohm8_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|8,Synthetic/Augmented,-3.1891685,15.130531
+data/5Ah/DT/0.1ohm9_charge.xlsx,0.1ohm9_charge.xlsx,5Ah,0.1ohm,3,5Ah|DT-charge|0.1ohm|aug|9,Synthetic/Augmented,-2.2085297,13.908967
+data/5Ah/DT/0.1Ω_70SOC - 1.xlsx,0.1Ω_70SOC - 1.xlsx,5Ah,0.1ohm,3,5Ah|DT|0.1ohm|raw|1,Real/Raw,1.0062246,10.144713
+data/5Ah/DT/0.1Ω_70SOC - 2.xlsx,0.1Ω_70SOC - 2.xlsx,5Ah,0.1ohm,3,5Ah|DT|0.1ohm|raw|2,Real/Raw,1.0921814,10.113793
+data/5Ah/DT/0soc 1ohm1_charge.xlsx,0soc 1ohm1_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|1,Synthetic/Augmented,6.738427,12.485698
+data/5Ah/DT/10ohm1_charge.xlsx,10ohm1_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|1,Synthetic/Augmented,9.130227,12.346975
+data/5Ah/DT/10ohm10_charge.xlsx,10ohm10_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|10,Synthetic/Augmented,11.098816,10.466753
+data/5Ah/DT/10ohm2_charge.xlsx,10ohm2_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|2,Synthetic/Augmented,10.135458,12.176706
+data/5Ah/DT/10ohm3_charge.xlsx,10ohm3_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|3,Synthetic/Augmented,11.121889,10.428863
+data/5Ah/DT/10ohm4_charge.xlsx,10ohm4_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|4,Synthetic/Augmented,9.031922,12.334334
+data/5Ah/DT/10ohm5_charge.xlsx,10ohm5_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|5,Synthetic/Augmented,9.094499,12.355884
+data/5Ah/DT/10ohm6_charge.xlsx,10ohm6_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|6,Synthetic/Augmented,10.213297,12.202932
+data/5Ah/DT/10ohm7_charge.xlsx,10ohm7_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|7,Synthetic/Augmented,11.1126995,10.441909
+data/5Ah/DT/10ohm8_charge.xlsx,10ohm8_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|8,Synthetic/Augmented,8.976661,12.3206
+data/5Ah/DT/10ohm9_charge.xlsx,10ohm9_charge.xlsx,5Ah,10ohm,1,5Ah|DT-charge|10ohm|aug|9,Synthetic/Augmented,10.203912,12.187748
+data/5Ah/DT/10Ω_30SOC -2.xlsx,10Ω_30SOC -2.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|2,Real/Raw,0.4754793,3.007138
+data/5Ah/DT/10Ω_30SOC -3.xlsx,10Ω_30SOC -3.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|3,Real/Raw,0.78776944,2.1969976
+data/5Ah/DT/10Ω_30SOC -4.xlsx,10Ω_30SOC -4.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|4,Real/Raw,0.73391664,3.078761
+data/5Ah/DT/10Ω_30SOC -5.xlsx,10Ω_30SOC -5.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|5,Real/Raw,1.2588962,2.0565414
+data/5Ah/DT/10Ω_30SOC -Y.xlsx,10Ω_30SOC -Y.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|30,Real/Raw,1.3963956,3.3586
+data/5Ah/DT/10Ω_50SOC -2.xlsx,10Ω_50SOC -2.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|2,Real/Raw,1.6429024,1.5981138
+data/5Ah/DT/10Ω_50SOC -3.xlsx,10Ω_50SOC -3.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|3,Real/Raw,1.813947,2.9594088
+data/5Ah/DT/10Ω_50SOC -4.xlsx,10Ω_50SOC -4.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|4,Real/Raw,2.2003844,2.1256022
+data/5Ah/DT/10Ω_50SOC -5.xlsx,10Ω_50SOC -5.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|5,Real/Raw,1.869437,2.2665145
+data/5Ah/DT/10Ω_50SOC -6.xlsx,10Ω_50SOC -6.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|6,Real/Raw,1.507852,3.9370487
+data/5Ah/DT/10Ω_50SOC -Y.xlsx,10Ω_50SOC -Y.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|50,Real/Raw,2.2009747,3.7685006
+data/5Ah/DT/10Ω_70SOC -2.xlsx,10Ω_70SOC -2.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|2,Real/Raw,1.0465487,1.468458
+data/5Ah/DT/10Ω_70SOC -3.xlsx,10Ω_70SOC -3.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|3,Real/Raw,0.7139965,3.6176937
+data/5Ah/DT/10Ω_70SOC -4.xlsx,10Ω_70SOC -4.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|4,Real/Raw,1.7089479,3.9766545
+data/5Ah/DT/10Ω_70SOC -5.xlsx,10Ω_70SOC -5.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|5,Real/Raw,1.0587404,2.6151597
+data/5Ah/DT/10Ω_70SOC -Y.xlsx,10Ω_70SOC -Y.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|70,Real/Raw,2.2562134,2.7458103
+data/5Ah/DT/10Ω_90SOC -2.xlsx,10Ω_90SOC -2.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|2,Real/Raw,2.409345,3.9272995
+data/5Ah/DT/10Ω_90SOC -3.xlsx,10Ω_90SOC -3.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|3,Real/Raw,2.2561526,-3.232046
+data/5Ah/DT/10Ω_90SOC -4.xlsx,10Ω_90SOC -4.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|4,Real/Raw,2.2286065,-3.1704102
+data/5Ah/DT/10Ω_90SOC -5.xlsx,10Ω_90SOC -5.xlsx,5Ah,10ohm,1,5Ah|DT|10ohm|raw|5,Real/Raw,2.2301621,-3.1839147
+data/5Ah/DT/1ohm10_charge.xlsx,1ohm10_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|10,Synthetic/Augmented,6.0036154,10.860746
+data/5Ah/DT/1ohm2_charge.xlsx,1ohm2_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|2,Synthetic/Augmented,5.649585,11.696206
+data/5Ah/DT/1ohm3_charge.xlsx,1ohm3_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|3,Synthetic/Augmented,5.9374895,11.004772
+data/5Ah/DT/1ohm4_charge.xlsx,1ohm4_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|4,Synthetic/Augmented,5.3098507,11.132661
+data/5Ah/DT/1ohm5_charge.xlsx,1ohm5_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|5,Synthetic/Augmented,5.066129,12.074389
+data/5Ah/DT/1ohm6_charge.xlsx,1ohm6_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|6,Synthetic/Augmented,5.931454,9.947491
+data/5Ah/DT/1ohm7_charge.xlsx,1ohm7_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|7,Synthetic/Augmented,5.292633,12.166505
+data/5Ah/DT/1ohm8_charge.xlsx,1ohm8_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|8,Synthetic/Augmented,5.3541675,12.336496
+data/5Ah/DT/1ohm9_charge.xlsx,1ohm9_charge.xlsx,5Ah,1ohm,2,5Ah|DT-charge|1ohm|aug|9,Synthetic/Augmented,5.9818454,10.884457
+data/5Ah/DT/1Ω_70SOC - 1.xlsx,1Ω_70SOC - 1.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|1,Real/Raw,2.638271,8.263943
+data/5Ah/DT/1Ω_70SOC - 2.xlsx,1Ω_70SOC - 2.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|2,Real/Raw,3.3561006,8.512515
+data/5Ah/DT/1Ω_70SOC - 3.xlsx,1Ω_70SOC - 3.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|3,Real/Raw,4.0787334,8.121255
+data/5Ah/DT/1Ω12.xlsx,1Ω12.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|12,Real/Raw,3.4158783,8.438909
+data/5Ah/DT/1Ω13.xlsx,1Ω13.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|13,Real/Raw,5.726256,6.282365
+data/5Ah/DT/1Ω14.xlsx,1Ω14.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|14,Real/Raw,4.2202806,8.428449
+data/5Ah/DT/1Ω15.xlsx,1Ω15.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|15,Real/Raw,3.2011282,8.680855
+data/5Ah/DT/1Ω16.xlsx,1Ω16.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|16,Real/Raw,4.182216,8.259173
+data/5Ah/DT/1Ω17.xlsx,1Ω17.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|17,Real/Raw,5.55289,6.4279675
+data/5Ah/DT/1Ω18.xlsx,1Ω18.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|18,Real/Raw,5.907294,6.15273
+data/5Ah/DT/1Ω19.xlsx,1Ω19.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|19,Real/Raw,3.967869,2.97658
+data/5Ah/DT/1Ω20.xlsx,1Ω20.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|20,Real/Raw,3.967869,2.97658
+data/5Ah/DT/1Ω21.xlsx,1Ω21.xlsx,5Ah,1ohm,2,5Ah|DT|1ohm|raw|21,Real/Raw,4.597266,8.074671
+data/5Ah/GZ/0.01Ω_2.xlsx,0.01Ω_2.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|2,Real/Raw,-9.332497,-23.33609
+data/5Ah/GZ/0.01Ω_3.xlsx,0.01Ω_3.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|3,Real/Raw,-9.311877,-22.596144
+data/5Ah/GZ/0.01Ω_4.xlsx,0.01Ω_4.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|4,Real/Raw,-9.740431,-22.816328
+data/5Ah/GZ/0.01Ω_5.xlsx,0.01Ω_5.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|5,Real/Raw,-8.930016,-22.212196
+data/5Ah/GZ/0.01Ω_6.xlsx,0.01Ω_6.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|6,Real/Raw,-8.542237,-22.331575
+data/5Ah/GZ/0.01Ω_7.xlsx,0.01Ω_7.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|7,Real/Raw,-9.611438,-22.124805
+data/5Ah/GZ/0.01Ω_8.xlsx,0.01Ω_8.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|8,Real/Raw,-8.578547,-22.976889
+data/5Ah/GZ/0.01Ω_9.xlsx,0.01Ω_9.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|9,Real/Raw,-8.990421,-23.419605
+data/5Ah/GZ/0.01Ω_99.xlsx,0.01Ω_99.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|99,Real/Raw,-8.745049,-22.987247
+data/5Ah/GZ/0.01Ω_Y.xlsx,0.01Ω_Y.xlsx,5Ah,0.01ohm,4,5Ah|GZ|0.01ohm|raw|01,Real/Raw,-9.668384,-23.078243
+data/5Ah/GZ/0.1Ω_2.xlsx,0.1Ω_2.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|2,Real/Raw,-7.8656015,-20.276386
+data/5Ah/GZ/0.1Ω_3.xlsx,0.1Ω_3.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|3,Real/Raw,-7.3652854,-19.714058
+data/5Ah/GZ/0.1Ω_4.xlsx,0.1Ω_4.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|4,Real/Raw,-7.506127,-20.336325
+data/5Ah/GZ/0.1Ω_5.xlsx,0.1Ω_5.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|5,Real/Raw,-6.768425,-20.028051
+data/5Ah/GZ/0.1Ω_6.xlsx,0.1Ω_6.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|6,Real/Raw,-6.6732516,-20.337969
+data/5Ah/GZ/0.1Ω_7.xlsx,0.1Ω_7.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|7,Real/Raw,-7.039644,-20.623508
+data/5Ah/GZ/0.1Ω_8.xlsx,0.1Ω_8.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|8,Real/Raw,-6.730514,-20.68517
+data/5Ah/GZ/0.1Ω_9.xlsx,0.1Ω_9.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|9,Real/Raw,-6.606282,-19.659687
+data/5Ah/GZ/0.1Ω_99.xlsx,0.1Ω_99.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|99,Real/Raw,-7.1356716,-19.731337
+data/5Ah/GZ/0.1Ω_Y.xlsx,0.1Ω_Y.xlsx,5Ah,0.1ohm,3,5Ah|GZ|0.1ohm|raw|1,Real/Raw,-7.4789724,-20.81496
+data/5Ah/GZ/10Ω_10.xlsx,10Ω_10.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|10,Real/Raw,-0.5567705,-16.479044
+data/5Ah/GZ/10Ω_2.xlsx,10Ω_2.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|2,Real/Raw,-1.830804,-16.100622
+data/5Ah/GZ/10Ω_3.xlsx,10Ω_3.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|3,Real/Raw,-1.3335375,-16.148056
+data/5Ah/GZ/10Ω_4.xlsx,10Ω_4.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|4,Real/Raw,-1.053312,-17.131899
+data/5Ah/GZ/10Ω_5.xlsx,10Ω_5.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|5,Real/Raw,-1.3759853,-16.88203
+data/5Ah/GZ/10Ω_6.xlsx,10Ω_6.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|6,Real/Raw,-1.6674408,-17.337212
+data/5Ah/GZ/10Ω_7.xlsx,10Ω_7.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|7,Real/Raw,-0.66372746,-16.102705
+data/5Ah/GZ/10Ω_8.xlsx,10Ω_8.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|8,Real/Raw,-1.7291209,-16.753698
+data/5Ah/GZ/10Ω_9.xlsx,10Ω_9.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|9,Real/Raw,-0.6290604,-16.772144
+data/5Ah/GZ/10Ω_Y.xlsx,10Ω_Y.xlsx,5Ah,10ohm,1,5Ah|GZ|10ohm|raw|10,Real/Raw,-0.96907544,-15.95106
+data/5Ah/GZ/1Ω_1.xlsx,1Ω_1.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|1,Real/Raw,-3.5261245,-17.746773
+data/5Ah/GZ/1Ω_2.xlsx,1Ω_2.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|2,Real/Raw,-3.9771328,-17.471838
+data/5Ah/GZ/1Ω_3.xlsx,1Ω_3.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|3,Real/Raw,-3.3058732,-17.635696
+data/5Ah/GZ/1Ω_4.xlsx,1Ω_4.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|4,Real/Raw,-4.003907,-17.292513
+data/5Ah/GZ/1Ω_5.xlsx,1Ω_5.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|5,Real/Raw,-3.8794966,-16.422709
+data/5Ah/GZ/1Ω_6.xlsx,1Ω_6.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|6,Real/Raw,-3.320486,-16.580776
+data/5Ah/GZ/1Ω_7.xlsx,1Ω_7.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|7,Real/Raw,-3.2380455,-16.959059
+data/5Ah/GZ/1Ω_8.xlsx,1Ω_8.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|8,Real/Raw,-3.930059,-16.771114
+data/5Ah/GZ/1Ω_9.xlsx,1Ω_9.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|9,Real/Raw,-3.2335665,-17.154156
+data/5Ah/GZ/1Ω_99.xlsx,1Ω_99.xlsx,5Ah,1ohm,2,5Ah|GZ|1ohm|raw|99,Real/Raw,-3.4569507,-16.407282
+data/5Ah/Normal/Normal_2.xlsx,Normal_2.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|2,Real/Raw,-1.7642899,-9.153879
+data/5Ah/Normal/Normal_3.xlsx,Normal_3.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|3,Real/Raw,-2.1785755,-12.386408
+data/5Ah/Normal/Normal_4.xlsx,Normal_4.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|4,Real/Raw,-1.9082155,-8.736599
+data/5Ah/Normal/Normal_5.xlsx,Normal_5.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|5,Real/Raw,-1.329654,-8.967135
+data/5Ah/Normal/Normal_6.xlsx,Normal_6.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|6,Real/Raw,-1.4389724,-8.732228
+data/5Ah/Normal/Normal_7.xlsx,Normal_7.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|7,Real/Raw,-2.2101834,-12.538152
+data/5Ah/Normal/Normal_8.xlsx,Normal_8.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|8,Real/Raw,-1.4379898,-9.388925
+data/5Ah/Normal/Normal_9.xlsx,Normal_9.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|9,Real/Raw,-1.3391639,-8.952987
+data/5Ah/Normal/Normal_99.xlsx,Normal_99.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|99,Real/Raw,-1.3774369,-8.499307
+data/5Ah/Normal/Normal_d10.xlsx,Normal_d10.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|10,Real/Raw,3.7030854,-5.361418
+data/5Ah/Normal/Normal_d12.xlsx,Normal_d12.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|12,Real/Raw,3.1031015,5.7520766
+data/5Ah/Normal/Normal_d13.xlsx,Normal_d13.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|13,Real/Raw,5.721713,5.6762137
+data/5Ah/Normal/Normal_d14.xlsx,Normal_d14.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|14,Real/Raw,5.401234,5.7737346
+data/5Ah/Normal/Normal_d15.xlsx,Normal_d15.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|15,Real/Raw,2.886394,7.891097
+data/5Ah/Normal/Normal_d2.xlsx,Normal_d2.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|2,Real/Raw,3.206217,-4.852203
+data/5Ah/Normal/Normal_d3.xlsx,Normal_d3.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|3,Real/Raw,3.1927416,-4.8500586
+data/5Ah/Normal/Normal_d4.xlsx,Normal_d4.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|4,Real/Raw,3.7756782,-5.5513525
+data/5Ah/Normal/Normal_d5.xlsx,Normal_d5.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|5,Real/Raw,2.7543814,-5.133392
+data/5Ah/Normal/Normal_d6.xlsx,Normal_d6.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|6,Real/Raw,2.8017516,-5.09652
+data/5Ah/Normal/Normal_d7.xlsx,Normal_d7.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|7,Real/Raw,3.5892015,-5.917435
+data/5Ah/Normal/Normal_d8.xlsx,Normal_d8.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|8,Real/Raw,3.2149377,-5.743387
+data/5Ah/Normal/Normal_d9.xlsx,Normal_d9.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|9,Real/Raw,2.6290655,-5.447308
+data/5Ah/Normal/Normal_dY.xlsx,Normal_dY.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|Normal_dY,Real/Raw,2.3888469,-4.339274
+data/5Ah/Normal/Normal.xlsx,Normal.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|Normal,Real/Raw,-0.9805675,2.6174743
+data/5Ah/Normal/Normal2.xlsx,Normal2.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|2,Real/Raw,3.8260765,7.1445856
+data/5Ah/Normal/Normal3.xlsx,Normal3.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|3,Real/Raw,5.333476,5.7083817
+data/5Ah/Normal/Normal4.xlsx,Normal4.xlsx,5Ah,Normal,0,5Ah|unknown|Normal|raw|4,Real/Raw,5.856402,5.012006

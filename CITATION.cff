@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "PHRC-ESC: Cross-Capacity LFP External Short-Circuit Detection"
+authors:
+  - family-names: "Author"
+    given-names: "First"
+year: 2026
+version: "0.1.0"
+repository-code: "https://github.com/your-username/PHRC-ESC-LFP-short-circuit-detection"
+license: "MIT"

@@ -1,0 +1,68 @@
+{
+  "source5Ah": {
+    "exactDuplicateCurveGroups": [
+      [
+        "data/5Ah/DT/1Ω19.xlsx",
+        "data/5Ah/DT/1Ω20.xlsx"
+      ]
+    ],
+    "foldChecks": [
+      {
+        "fold": 1,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      },
+      {
+        "fold": 2,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      },
+      {
+        "fold": 3,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      },
+      {
+        "fold": 4,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      },
+      {
+        "fold": 5,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      }
+    ]
+  },
+  "target100Ah": {
+    "exactDuplicateCurveGroups": [],
+    "foldChecks": [
+      {
+        "fold": 1,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      },
+      {
+        "fold": 2,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      },
+      {
+        "fold": 3,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      },
+      {
+        "fold": 4,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      },
+      {
+        "fold": 5,
+        "exact_curve_signature_overlap": 0,
+        "file_overlap": 0
+      }
+    ]
+  },
+  "transferNote": "Source rows are always training rows; target test folds are never used for scaler, feature selection, centroid, or KNN support fitting."
+}

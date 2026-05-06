@@ -1,0 +1,2 @@
+﻿class,n,valid_post_onset_localized_n,pre_onset_excluded_n,unlocalized_or_censored_n,valid_localization_rate,classification_can_still_be_correct_when_unlocalized,paper_wording
+10ohm,20,8,2,10,0.4,1,"10 ohm is a weak-boundary case: sample-level fault classification can be correct, but reliable online onset localization is available only for the valid subset."

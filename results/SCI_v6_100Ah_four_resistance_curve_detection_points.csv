@@ -1,0 +1,5 @@
+class,file,detected_time_s,detected_voltage_V,note
+10 Ω,data/100Ah\10Ω 5.xlsx,439.6,3.1427,Top two markers exclude the initial rest-to-current transition; bottom two panels are unchanged from the prior figure.
+1 Ω,data/100Ah\1Ω 4.xlsx,137.1,3.0686,Top two markers exclude the initial rest-to-current transition; bottom two panels are unchanged from the prior figure.
+0.1 Ω,data/100Ah\0.1ohm cc 6.xlsx,82.0,3.387,Top two markers exclude the initial rest-to-current transition; bottom two panels are unchanged from the prior figure.
+0.01 Ω,data/100Ah\0.01ohmcc1.xlsx,56.8,3.483701,Top two markers exclude the initial rest-to-current transition; bottom two panels are unchanged from the prior figure.

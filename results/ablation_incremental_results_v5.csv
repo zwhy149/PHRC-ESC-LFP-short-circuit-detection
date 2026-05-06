@@ -1,0 +1,10 @@
+module,name,feature_count,accuracy,macro_f1,macro_fpr,macro_fnr,wrong_n,promoted_to_main,note
+M0,Statistical+slope,36,0.797752808988764,0.8050510794794761,0.05149039961428288,0.1999624060150376,18,1,basic statistical/slope features
+M1,M0+physics residual,50,0.8764044943820225,0.8775280158206987,0.031124535579568336,0.12,11,1,adds physically interpretable residual/drop features
+M2,M1+shapelets,141,0.8089887640449438,0.8078053229232702,0.04823959840040841,0.19078947368421054,17,0,tested but not promoted; shapelets did not improve the clean fold result
+M3,M2+wavelet/Haar,173,0.8089887640449438,0.8078569225104735,0.0484744320598996,0.19078947368421054,17,0,tested but not promoted; wavelet/Haar did not improve the clean fold result
+M4,M1+hard-boundary calibrator,50,0.9438202247191011,0.9478616091763634,0.014409937888198757,0.053552631578947366,5,1,fold-safe 0.1ohm hard-boundary calibration restores two safety-critical misses
+M5,M4+uncertainty rejection 100% coverage,173,0.9438202247191011,,,,,0,deployment-only; not primary accuracy
+M5,M4+uncertainty rejection 95% coverage,173,0.9647,,,,,0,deployment-only; not primary accuracy
+M5,M4+uncertainty rejection 90% coverage,173,0.975,,,,,0,deployment-only; not primary accuracy
+M5,M4+uncertainty rejection 85% coverage,173,0.9868,,,,,0,deployment-only; not primary accuracy

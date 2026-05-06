@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+.env
+.env.*
+
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+outputs/
+tmp/
+*.log
+
+# Raw/private data should not be committed unless explicitly cleared.
+data/
+raw_data/
+private_data/
+*.xlsx
+*.xls
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

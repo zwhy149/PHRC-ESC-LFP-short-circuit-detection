@@ -1,0 +1,5 @@
+class,n_total,valid_alarm_n,pre_onset_alarm_n,censored_unlocalized_n,within_0p3s_n,median_delay_s,mean_delay_s,max_delay_s,note
+10 Ω,20,8,2,10,8,0.0,0.0,0.0,Delays within 0.3 s should not be ranked because BABY raw onset uses a 0.3 s window and the online alarm uses causal EMA/CUSUM confirmation.
+1 Ω,19,10,0,9,9,0.0,6.580000000000001,65.80000000000001,Delays within 0.3 s should not be ranked because BABY raw onset uses a 0.3 s window and the online alarm uses causal EMA/CUSUM confirmation.
+0.1 Ω,20,20,0,0,20,0.0,0.004999999999999716,0.09999999999999432,Delays within 0.3 s should not be ranked because BABY raw onset uses a 0.3 s window and the online alarm uses causal EMA/CUSUM confirmation.
+0.01 Ω,14,14,0,0,14,0.10000000000000853,0.10000000000000193,0.20000000000000284,Delays within 0.3 s should not be ranked because BABY raw onset uses a 0.3 s window and the online alarm uses causal EMA/CUSUM confirmation.

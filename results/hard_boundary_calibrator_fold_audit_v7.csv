@@ -1,0 +1,6 @@
+﻿fold,target_train_n,target_test_n,calibrator_train_n,calibrator_train_normal_n,calibrator_train_0p1ohm_n,target_test_normal_n,target_test_0p1ohm_n,train_test_file_overlap_n,learned_threshold,threshold_source,test_fold_used_for_threshold,calibrator_feature_family
+1,71,18,29,13,16,3,4,0,0.5,target_train_fold_only,0,base class probabilities + voltage residual/drop/shape features
+2,71,18,29,13,16,3,4,0,0.5,target_train_fold_only,0,base class probabilities + voltage residual/drop/shape features
+3,71,18,29,13,16,3,4,0,0.5,target_train_fold_only,0,base class probabilities + voltage residual/drop/shape features
+4,71,18,28,12,16,4,4,0,0.5,target_train_fold_only,0,base class probabilities + voltage residual/drop/shape features
+5,72,17,29,13,16,3,4,0,0.5,target_train_fold_only,0,base class probabilities + voltage residual/drop/shape features
