@@ -1,0 +1,11 @@
+[
+  {
+    "regime": "PHRC_TAGS_2026_ET_spec93",
+    "head": "et",
+    "train": "pool",
+    "source_weight": 1.25,
+    "hard_weight": 3.0,
+    "proto": true,
+    "objective": "specificity_guard"
+  }
+]

@@ -1,0 +1,4 @@
+﻿model,normal_heldout_appearances,normal_fp,specificity_pooled,hard_negative_appearances,hard_negative_fp,hard_negative_fpr,fault_heldout_appearances,fault_fn
+ET transfer,29,2,0.9310344827586207,14,2,0.14285714285714285,103,3
+ET transfer + late guard,29,1,0.9655172413793104,14,1,0.07142857142857142,103,3
+ET transfer + dual guard,29,0,1.0,14,0,0.0,103,4

@@ -1,0 +1,12 @@
+﻿sample_id,file_name,binary,n_seed_models,positive_votes,vote_fraction,y_pred,ensemble_alarm_time_s,delay_s
+public__111_new_cell__short_circuit_machine,111_new_cell__short_circuit_machine.csv,1,5,5,1.0,1,100.0,94.0
+public__111_old_cell__hioki_logger,111_old_cell__hioki_logger.csv,1,5,5,1.0,1,250.0,220.0
+public__121_new_air_module__short_circuit_machine,121_new_air_module__short_circuit_machine.csv,1,5,5,1.0,1,100.0,5.0
+public__122_old_air_module__short_circuit_machine,122_old_air_module__short_circuit_machine.csv,1,5,5,1.0,1,150.0,150.0
+public__123_new_liquid_module__short_circuit_machine,123_new_liquid_module__short_circuit_machine.csv,1,5,3,0.6,1,250.0,243.0
+public__124_old_liquid_module__short_circuit_machine,124_old_liquid_module__short_circuit_machine.csv,1,5,3,0.6,1,250.0,243.0
+public__132_new_structure_air_old_pack__short_circuit_machine,132_new_structure_air_old_pack__short_circuit_machine.csv,1,5,4,0.8,1,250.0,243.0
+public__133_old_structure_air_new_pack__short_circuit_machine,133_old_structure_air_new_pack__short_circuit_machine.csv,1,5,5,1.0,1,100.0,5.0
+public__134_old_structure_air_old_pack__short_circuit_machine,134_old_structure_air_old_pack__short_circuit_machine.csv,1,5,5,1.0,1,150.0,150.0
+public__135_new_liquid_pack__short_circuit_machine,135_new_liquid_pack__short_circuit_machine.csv,1,5,3,0.6,1,250.0,243.0
+public__136_old_liquid_pack__test_data,136_old_liquid_pack__test_data.csv,1,5,3,0.6,1,250.0,243.0

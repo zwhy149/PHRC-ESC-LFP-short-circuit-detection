@@ -1,0 +1,1 @@
+﻿sample_id,file_name,binary,hard_negative,severity_name,onset_s,duplicate_group,prob_50s,prob_75s,prob_100s,prob_150s,prob_250s,prob_400s,y_true,y_pred,alarm_time_s,delay_s,regime,seed,split,base_thresholds_json,thresholds_json,late_horizon_margin,late_horizon_start_s,early_single_hit_floor,early_single_hit_horizon_s

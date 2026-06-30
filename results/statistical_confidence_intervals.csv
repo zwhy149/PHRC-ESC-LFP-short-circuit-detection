@@ -1,0 +1,13 @@
+﻿model,metric,pooled_value,wilson95_low,wilson95_high,seed_mean,seed_bootstrap95_low,seed_bootstrap95_high,successes,n,note
+ET transfer,accuracy,0.9621212121212122,0.9143919640569403,0.9837138208716186,0.9632071632071633,0.9341066341066341,0.9923076923076923,127,132,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer,recall,0.970873786407767,0.9178416343391798,0.9900456321833555,0.9718614718614719,0.9337662337662337,1.0,100,103,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer,specificity,0.9310344827586207,0.7803541984972431,0.9808787338305667,0.9266666666666665,0.8466666666666667,1.0,27,29,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer,precision,0.9803921568627451,0.931306915989651,0.9946062478304136,0.9818181818181818,0.9636363636363636,1.0,100,102,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer + late guard,accuracy,0.9696969696969697,0.9246748910807321,0.9881539395023935,0.9708994708994709,0.9412698412698413,1.0,128,132,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer + late guard,recall,0.970873786407767,0.9178416343391798,0.9900456321833555,0.9718614718614719,0.9337662337662337,1.0,100,103,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer + late guard,specificity,0.9655172413793104,0.8282447812067973,0.9938867857072374,0.9666666666666666,0.9,1.0,28,29,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer + late guard,precision,0.9900990099009901,0.9460328420055449,0.9982500887510318,0.990909090909091,0.9727272727272727,1.0,100,101,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer + dual guard,accuracy,0.9696969696969697,0.9246748910807321,0.9881539395023935,0.970042328042328,0.9472275132275131,0.9928571428571429,128,132,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer + dual guard,recall,0.9611650485436893,0.9043719309878657,0.9847960104517308,0.961335156071998,0.9317612212349055,0.990909090909091,99,103,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer + dual guard,specificity,1.0,0.8830302015002593,1.0,1.0,1.0,1.0,29,29,pooled held-out appearances; repeated-split appearances are not fully independent
+ET transfer + dual guard,precision,1.0,0.9626467879321726,1.0,1.0,1.0,1.0,99,99,pooled held-out appearances; repeated-split appearances are not fully independent

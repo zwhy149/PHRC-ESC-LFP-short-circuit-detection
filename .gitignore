@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local raw data and temporary outputs
+data/
+raw_data/
+work/
+outputs/
+*.xlsx
+*.xls
+
+# System files
+.DS_Store
+Thumbs.db
+
